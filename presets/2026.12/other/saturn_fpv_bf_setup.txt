@@ -635,12 +635,12 @@
 			set motor_pwm_protocol = DSHOT300
 			set pid_process_denom = 2
 			set motor_poles = 14
-#			set ibata_scale = 
-#			set acc_calibration = 
-#			set align_board_roll = 
-#			set align_board_pitch = 
-#			set align_board_yaw = 
-#			set motor_output_reordering = 
+			set ibata_scale = 200 #from manual, not calibrated
+			set acc_calibration = -8,-3,16,1
+			set align_board_roll = 0
+			set align_board_pitch = 0
+			set align_board_yaw = 180
+			set motor_output_reordering = 3,2,1,0,4,5,6,7
 		#$ OPTION END
 		#$ OPTION BEGIN (UNCHECKED): JeNo Halo
 			set craft_name = JeNo Halo
@@ -798,6 +798,16 @@
 			set esc_sensor_uart = NONE
 		#$ OPTION END
 		#$ OPTION BEGIN (UNCHECKED): Jeno T-Hobby
+			set msp_2_uart = NONE #msp_1_uart stays on USB (VCP)
+			set msp_3_uart = NONE
+			set rx_uart = UART2
+			set osd_uart = UART1 #HD goggles (MSP DisplayPort)
+			set osd_displayport_device = MSP
+			set vtx_type = MSP
+			set vtx_uart = UART1
+			set gps_uart = UART3
+			set gps_baud = 115200
+			set esc_sensor_uart = NONE
 		#$ OPTION END
 		#$ OPTION BEGIN (UNCHECKED): Jeno TP5
 			set msp_2_uart = NONE #msp_1_uart stays on USB (VCP)

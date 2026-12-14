@@ -516,7 +516,7 @@
       "nmea",
       "no rpm",
       "noisy",
-      "Normal",
+      "normal",
       "O3 & O4",
       "O3 air unit",
       "Omni",
@@ -538,7 +538,7 @@
       "quaddiction",
       "quick",
       "R9",
-      "Race",
+      "race",
       "race rates ctzsnooze actual",
       "race v1",
       "race v2",
@@ -1086,6 +1086,264 @@
       "priority": 100
     },
     {
+      "fullPath": "presets/2025.12/filters/basic_no_rpm_clean.txt",
+      "hash": "76d7b03ab9bc418a3389b7c7795457f6368e887629ce2825a10391c99b3ec503",
+      "title": "2025.12 Filter settings for CLEAN build WITH NO RPM FILTERING.",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "filtering",
+        "clean",
+        "no rpm",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2025.12/filters/basic_no_rpm_noisy.txt",
+      "hash": "ba7f2f42ac4b0da1d526a0637ddbbb46f0266b9722c917cf8fe18c4e8b42a95e",
+      "title": "2025.12 Filter settings for NOISY build WITH NO RPM FILTERING.",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "filtering",
+        "noisy",
+        "no rpm",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2025.12/filters/basic_no_rpm_normal.txt",
+      "hash": "b57e52e4c47b8d6d65a239841a7e90cf86dfdfe0dd7e70b2411f1538cb9e1c10",
+      "title": "2025.12 Filter settings for NORMAL build WITH NO RPM FILTERING.",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "filtering",
+        "normal",
+        "no rpm",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2025.12/filters/basic_no_rpm_very_clean.txt",
+      "hash": "bc23c7359b028a1cefdac2095509b0857b0efa9c879c7a6d21b7bbbf4a31c1fc",
+      "title": "2025.12 Filter settings for VERY CLEAN build WITHOUT RPM FILTERING.",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "no rpm",
+        "filter",
+        "filters",
+        "filtering",
+        "very clean",
+        "very",
+        "clean",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2025.12/filters/basic_no_rpm_very_noisy.txt",
+      "hash": "356c6909618d804b44c20281e392a7e37d2d9828e06055e3342dc8959ef24b6b",
+      "title": "2025.12 Filter settings for VERY NOISY build WITH NO RPM FILTERING.",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "very noisy",
+        "very",
+        "noisy",
+        "no rpm",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2025.12/filters/basic_rpm_clean.txt",
+      "hash": "34abc8b0af90d0eb6b49f6acf8c925c89e0f59a139e48cc375936a5abf1c4731",
+      "title": "2025.12 Filter settings for CLEAN build with RPM FILTERING.",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "DShot telemetry",
+        "filter",
+        "filters",
+        "clean",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2025.12/filters/basic_rpm_noisy.txt",
+      "hash": "5df96539f0fce74d48a7f6c91bfe8cc5bd3074b18e1cfaba638442e4d464a102",
+      "title": "2025.12 Filter settings for NOISY build with RPM FILTERING.",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "DShot telemetry",
+        "filter",
+        "filters",
+        "noisy",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2025.12/filters/basic_rpm_normal.txt",
+      "hash": "0f213f619d76032512e2f35c2a21d9109991ba93d581ff22f5e848cd72ca38be",
+      "title": "2025.12 Filter settings for NORMAL build with RPM FILTERING.",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "DShot telemetry",
+        "filter",
+        "filters",
+        "normal",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2025.12/filters/basic_rpm_very_clean.txt",
+      "hash": "b36f3de57d065bda4cb08ac12d18875fac2eebe3951719e26003287c0c2f7c5e",
+      "title": "2025.12 Filter settings for VERY CLEAN build with RPM FILTERING.",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "filter",
+        "filters",
+        "filtering",
+        "very clean",
+        "very",
+        "clean",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2025.12/filters/basic_rpm_very_noisy.txt",
+      "hash": "bd632b6f6ef5407da037be9e4f2958d8e135a0382e4bf25251fb9e32dee407cb",
+      "title": "2025.12 Filter settings for VERY NOISY build with RPM FILTERING.",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "filter",
+        "filters",
+        "filtering",
+        "very",
+        "noisy",
+        "very noisy",
+        "hot",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2025.12/filters/defaults.txt",
+      "hash": "b9ab78b333a1a5bbeb4a5b588337674565ccfa04b7054f57d13276764fafb01b",
+      "title": "Default 2025.12 Filter settings",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "filter",
+        "filters",
+        "reset"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2025.12/filters/rubberquads/squirrel_35_filter.txt",
+      "hash": "13cf47d1e0f77ff3fa2157354ee35f1400208a660f27800b846754e31e73d21c",
+      "title": "2025.12 Filter settings for the RubberQuads Squirrel 35 (with RPM FILTERING).",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "rubberquads",
+        "squirrel",
+        "DShot telemetry",
+        "filter",
+        "filters",
+        "clean",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Volker Göschl-Covrljan",
+      "priority": 100
+    },
+    {
       "fullPath": "presets/2025.12/osd/defaults.txt",
       "hash": "82aecb211c6ed2fc0d6bcbefd59c2535b324c34f73c1c2649cdb821adaf2b63f",
       "title": "Default 2025.12 OSD settings",
@@ -1228,8 +1486,27 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/2025.12/osd/YarosFPV_DJI_O3_OSD.txt",
+      "hash": "f0386db3e6664ca185adeed0801c5c28de39c5d640080bdf5d3e216f916fc242",
+      "title": "Yaros FPV HD OSD",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "DJI",
+        "HD",
+        "HDOSD",
+        "OSD",
+        "YAROSFPV"
+      ],
+      "author": "YarosFPV (Yaroslav Syubayev)",
+      "priority": 0
+    },
+    {
       "fullPath": "presets/2025.12/other/blackbox_disable.txt",
-      "hash": "88b85f4fcc0dc75355af77a5d5a117e42a678fad18be0891178a437b456e13aa",
+      "hash": "08b920cf527585067c62432d8b40386146b1870bc00b38e23220e8f230a6c1b2",
       "title": "2025.12 Blackbox disable settings",
       "firmware_version": [
         "2025.12"
@@ -1244,6 +1521,43 @@
         "sugarK"
       ],
       "author": "sugarK",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/other/reset_3d.txt",
+      "hash": "52385634e24c534dac9da4ca96e6cf9958872a8b4534d2c6b480273c27fd5e2c",
+      "title": "Reset 3D settings to 2025.12 default settings",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "OTHER",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "3d",
+        "upside down"
+      ],
+      "author": "Betaflight",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/other/reset_blackbox.txt",
+      "hash": "fcbee3123d663b7de920e86f6a2d936583cd7301d5dd927c5237a03cebb7324b",
+      "title": "Reset 2025.12 Blackbox settings",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "OTHER",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "blackbox",
+        "logging",
+        "log"
+      ],
+      "author": "Betaflight",
       "priority": 0
     },
     {
@@ -1265,6 +1579,42 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/2025.12/other/reset_launch_mode.txt",
+      "hash": "ea3f998e4240bf95f1829354ac90dea1037265cee6d546632125b78fdd97adab",
+      "title": "Reset Launch Mode settings",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "OTHER",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "names",
+        "launch",
+        "launch_mode"
+      ],
+      "author": "Betaflight",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/other/reset_stats.txt",
+      "hash": "09692ff187f7905f7aa71ff2093e804752c27a029074314f62ab3d1aef719338",
+      "title": "Reset 2025.12 Stats",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "OTHER",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset statistics",
+        "stats"
+      ],
+      "author": "Betaflight",
+      "priority": 0
+    },
+    {
       "fullPath": "presets/2025.12/other/saturn_fpv_bf_setup.txt",
       "hash": "e5cc28d6f75119ac95aaded6ccdf9c60e1a2747bbbceae094d078de712652a5b",
       "title": "Saturn FPV Setup",
@@ -1279,6 +1629,25 @@
       ],
       "author": "Saturn FPV",
       "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/rates/BMSThomas.txt",
+      "hash": "48860804fd7fe4350094c0b0be62c29494f837e6ed3508a72b6d54d27b537748",
+      "title": "BMSThomas racing/freestyle rates",
+      "firmware_version": [
+        "2025.12",
+        "2026.6"
+      ],
+      "category": "RATES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "racing",
+        "BMSThomas",
+        "rates",
+        "MultiGP"
+      ],
+      "author": "BMSThomas",
+      "priority": 10000
     },
     {
       "fullPath": "presets/2025.12/rates/defaults.txt",
@@ -1316,12 +1685,54 @@
       "priority": 10000
     },
     {
-      "fullPath": "presets/2025.12/rates/UAV_tech.txt",
-      "hash": "5d2de9886e667fff5db6079e6b93fb7c7552f8e9abe61c48ab8726794852e63d",
-      "title": "UAV Tech Rates (with Cinematic/Whoop Options)",
+      "fullPath": "presets/2025.12/rates/Garban_race.txt",
+      "hash": "6a163719d056ce3ffc71202a0be87b6191304fd2638e06a48ca2fd43a79c4af3",
+      "title": "Garban Official race rates",
       "firmware_version": [
         "2025.12",
         "2026.6"
+      ],
+      "category": "RATES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "racing",
+        "rates",
+        "DDC",
+        "Acrobaix",
+        "Garban"
+      ],
+      "author": "Garban",
+      "priority": 10000
+    },
+    {
+      "fullPath": "presets/2025.12/rates/rubberquads_team_rates.txt",
+      "hash": "4a6533b17238b837ad7699dc36c6792edb2e3208dec5848ab2c66edb915a0585",
+      "title": "RubberQuads Team Rates",
+      "firmware_version": [
+        "2025.12",
+        "2026.6"
+      ],
+      "category": "RATES",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "rates",
+        "freestyle",
+        "race",
+        "der_V",
+        "settek",
+        "rubberquads"
+      ],
+      "author": "Volker Göschl-Covrljan",
+      "priority": 10000
+    },
+    {
+      "fullPath": "presets/2025.12/rates/UAV_tech.txt",
+      "hash": "aa17a19f9a5b74fe71ba055aeba3c857444d3403ce162e3d5296e3b8933d7bba",
+      "title": "UAV Tech Rates (with Cinematic/Whoop Options)",
+      "firmware_version": [
+        "2025.12",
+        "2026.6",
+        "2026.12"
       ],
       "category": "OTHER",
       "status": "COMMUNITY",
@@ -3242,6 +3653,632 @@
       "priority": 1000000000000
     },
     {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_3.5_filters.txt",
+      "hash": "937beae4a61d58e6756fb2cb32047a26e86d42750df6f97f11bc734ab7515fa9",
+      "title": "AOS 3.5 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "3.5"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_4_filters.txt",
+      "hash": "d409e32848e3f35234cfb24a0c4b373da8e3ba494e34ea82b123b9cb2dd0dfa5",
+      "title": "AOS 4 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "4"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_5.5_filters.txt",
+      "hash": "f07389142b497c4f6627981d425e756b43bd7b44c1d2c4d0d6ddbf337341dc10",
+      "title": "AOS 5.5 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "5.5"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_5_filters.txt",
+      "hash": "4db1ec1b0ee68664ef099c4841c9d41c865d0a3a53aaf7ac62e90a18b2ef107a",
+      "title": "AOS 5 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "5"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_65mm_filters.txt",
+      "hash": "961db6bccf33223abab0b5485914dcabd38a5388cf2faba7e01a907b1fd1cb1b",
+      "title": "AOS 65mm Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "65mm",
+        "tiny",
+        "whoop"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_6_filters.txt",
+      "hash": "70e081020d02910c4cd144fb5f0589d3daf01eab92d4f49982ac57e0a5b6d830",
+      "title": "AOS 6 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "6"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_7_filters.txt",
+      "hash": "95a3ef4596b96df73b78e9ab835bc9fa1ae987d313a7f2aa25e54a1b42cd4c16",
+      "title": "AOS 7 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "7"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_cine20_filters.txt",
+      "hash": "b53be37b9fdd7a6c314f6d199234724183ed0e9c7f61d304499d5d29f5b87de3",
+      "title": "AOS Cine20 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "cine",
+        "20"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_cine25_filters.txt",
+      "hash": "6ade2cbe69813da074243a1ea30a201be34ba17f6c0664869f1b2f6fc81ee603",
+      "title": "AOS Cine25 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "cine",
+        "25"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_cine30_filters.txt",
+      "hash": "1c2276c212d967c706eb224e4344e1e0bf1dbf3fc77070fdf376f6063e6f71b9",
+      "title": "AOS Cine30 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "cine",
+        "30"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_cine35_filters.txt",
+      "hash": "566329670bec53bc4527ac66a43b7514544089572138c76d717fa9fc590b173b",
+      "title": "AOS Cine35 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "cine",
+        "35"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_cine40_filters.txt",
+      "hash": "7d7b503e0a8ea05f340b4a8ea4366dbd064c64839ddabf6a24c0722c5833000a",
+      "title": "AOS Cine40 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "cine",
+        "40"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_cine80_filters.txt",
+      "hash": "039a90636d1704d4240f3bb8fdb406078d258cc670f078bed2da23946f93ae24",
+      "title": "AOS Cine80 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "cine80"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_hs5_filters.txt",
+      "hash": "2894855f564c20c441a04eb416f836028eda46d1d7664601f1e4d9d1f7374e0a",
+      "title": "AOS HS5 200mph Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "HS5"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_lr5_filters.txt",
+      "hash": "77c671e651a1014c158dca7e98e686cb1ed66e45235c0f371c3405f40f93bfd3",
+      "title": "AOS LR5 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "lr5"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_t3_filters.txt",
+      "hash": "bef20794c7db0f61ec48044b95e2150a240b3b9c85b2531071b401df22dd6190",
+      "title": "AOS T3 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "T3",
+        "3"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_ul10_filters.txt",
+      "hash": "7ad6d320c2501d2d2e67e90e6bc7f78761e8a87182947c8094f27d258d661ae2",
+      "title": "AOS UL10 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "ul10"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_ul5_filters.txt",
+      "hash": "6db199661391b9cc30ab638d2e1133da463fd785b29bec8b7e7964d6641fb3e4",
+      "title": "AOS UL5 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "ul5"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_ul7_filters.txt",
+      "hash": "0de19defa0fcd998baa7344e5a714b2a0d2d2a9cc8a6b5f8443b0b9d7a8d4deb",
+      "title": "AOS UL7 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "ul7"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/aos_rc/aos_ul8_filters.txt",
+      "hash": "009fa417235f580b0a5f950fd1119c6eb800aef5dae9454e134d61a26f09e6dd",
+      "title": "AOS UL8 Filters",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "ul8"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/basic_no_rpm_clean.txt",
+      "hash": "254266237cc5f393f5667453dd1dec46bfe50d0711449653194801b5c7a115c0",
+      "title": "2026.12 Filter settings for CLEAN build WITH NO RPM FILTERING.",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "filtering",
+        "clean",
+        "no rpm",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/basic_no_rpm_noisy.txt",
+      "hash": "3d433dbf7024bfe4787b682cde24500fc1eeb1555bdd4bad4d89a4da960764a5",
+      "title": "2026.12 Filter settings for NOISY build WITH NO RPM FILTERING.",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "filtering",
+        "noisy",
+        "no rpm",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/basic_no_rpm_normal.txt",
+      "hash": "de77f402499b11edf91c2c6f7d007922abc25697538d0c5279c518401f658ed1",
+      "title": "2026.12 Filter settings for NORMAL build WITH NO RPM FILTERING.",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "filtering",
+        "normal",
+        "no rpm",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/basic_no_rpm_very_clean.txt",
+      "hash": "750175bafc4698c70e3cff793adcba5ed50f66784faa23bfb721c8ca986aac55",
+      "title": "2026.12 Filter settings for VERY CLEAN build WITHOUT RPM FILTERING.",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "no rpm",
+        "filter",
+        "filters",
+        "filtering",
+        "very clean",
+        "very",
+        "clean",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/basic_no_rpm_very_noisy.txt",
+      "hash": "ee51ab23ab9a4d9a2ac896dfb8b0e1ff2e0112746ff65a82ed656c8d76286719",
+      "title": "2026.12 Filter settings for VERY NOISY build WITH NO RPM FILTERING.",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "very noisy",
+        "very",
+        "noisy",
+        "no rpm",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/basic_rpm_clean.txt",
+      "hash": "26dd5cc1ed498d0f0912403886040971bb4d026a0b861564f2722aaa966e4f03",
+      "title": "2026.12 Filter settings for CLEAN build with RPM FILTERING.",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "DShot telemetry",
+        "filter",
+        "filters",
+        "clean",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/basic_rpm_noisy.txt",
+      "hash": "d732c10772e8e96ea63fe3d5dfbd4bf3415dff764ba515f0a4c88ae3a94fe32c",
+      "title": "2026.12 Filter settings for NOISY build with RPM FILTERING.",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "DShot telemetry",
+        "filter",
+        "filters",
+        "noisy",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/basic_rpm_normal.txt",
+      "hash": "51bef8b8194d2979d2066d3ddeffd5999fdc854f2a9947ffcb62d9713c81e93a",
+      "title": "2026.12 Filter settings for NORMAL build with RPM FILTERING.",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "DShot telemetry",
+        "filter",
+        "filters",
+        "normal",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/basic_rpm_very_clean.txt",
+      "hash": "ff082e7f9eb7b968f81d0c321e44a684471d21ebbb875c3a77aa81040472838c",
+      "title": "2026.12 Filter settings for VERY CLEAN build with RPM FILTERING.",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "filter",
+        "filters",
+        "filtering",
+        "very clean",
+        "very",
+        "clean",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/filters/basic_rpm_very_noisy.txt",
+      "hash": "a177ee34cfdf75a9a796371976a7ce2d95be13d9b474b781c6ffe126e3c821d6",
+      "title": "2026.12 Filter settings for VERY NOISY build with RPM FILTERING.",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "filter",
+        "filters",
+        "filtering",
+        "very",
+        "noisy",
+        "very noisy",
+        "hot",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
       "fullPath": "presets/2026.12/filters/defaults.txt",
       "hash": "a4ff87065ba8ece62f9610f92bf499fef3737959c8fb2da556baf3f353eb7184",
       "title": "Default 2026.12 Filter settings",
@@ -3260,8 +4297,181 @@
       "priority": 100
     },
     {
+      "fullPath": "presets/2026.12/filters/rubberquads/squirrel_35_filter.txt",
+      "hash": "f18abb977f2156a52ae85f047691c52fedc6aca9362b7d8f20b606ecf215e31b",
+      "title": "2026.12 Filter settings for the RubberQuads Squirrel 35 (with RPM FILTERING).",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "FILTERS",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "rubberquads",
+        "squirrel",
+        "DShot telemetry",
+        "filter",
+        "filters",
+        "clean",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Volker Göschl-Covrljan",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.12/osd/defaults.txt",
+      "hash": "b4057e0f45f824ecddc3b0a33dd16f6dcc50299c76e09b47ff6aae038b664ab4",
+      "title": "Default 2026.12 OSD settings",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OSD",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "OSD"
+      ],
+      "author": "Betaflight",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/osd/FaderFPV_DJI.txt",
+      "hash": "92e037b005d05f2f9d0a62d9f20136d985a9daff37f7e1b57f34db31f0b67e04",
+      "title": "Nicholas Young DJI OSD",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "fader fpv",
+        "secretfader",
+        "nicholas young",
+        "fictive flame"
+      ],
+      "author": "Nicholas Young (Fader FPV)",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/osd/JazzMutant_HDZero_osd.txt",
+      "hash": "41a500ff1b7cec61a77b6658e452ad62329cac77388d496be9b8cca555f94f44",
+      "title": "JazzMutant HDZero OSD",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OSD",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "HDZERO",
+        "HD",
+        "HDOSD",
+        "OSD",
+        "JazzMutant",
+        "Racing"
+      ],
+      "author": "JazzMutant",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/osd/sugark_analog_osd.txt",
+      "hash": "2cabc8668d75609f6cd0ae34659370ad2f641c4f80ebe1b5c1c9ffe502c185ef",
+      "title": "sugarK analog OSD",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "analog",
+        "SD",
+        "whoop",
+        "OSD",
+        "sugarK",
+        "racing"
+      ],
+      "author": "sugarK",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/osd/sugark_hdzero_osd.txt",
+      "hash": "1e9d86d91545e348e1221e2cb04d1b17e9700219512b0f834931aa5566893252",
+      "title": "sugarK HDzero OSD",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "hdzero",
+        "HD",
+        "HDOSD",
+        "OSD",
+        "sugarK",
+        "racing"
+      ],
+      "author": "sugarK",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/other/blackbox_disable.txt",
+      "hash": "ed6febba2fc45ab05f3e6f2d19c43a0b8452ee1386e85589117992862fddf10c",
+      "title": "2026.12 Blackbox disable settings",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OTHER",
+      "status": "OFFICIAL",
+      "keywords": [
+        "blackbox",
+        "logging",
+        "log",
+        "disable",
+        "sugarK"
+      ],
+      "author": "sugarK",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/other/reset_blackbox.txt",
+      "hash": "6eacaa875ae05eeb3c42b2e6ca699199d6b54a7e081d93d993fa3735250a8d0a",
+      "title": "Reset 2026.12 Blackbox settings",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OTHER",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "blackbox",
+        "logging",
+        "log"
+      ],
+      "author": "Betaflight",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/other/reset_gps.txt",
+      "hash": "2d8b5af8dc32c06a91498fa748e8c573e237b4daa15457fb093e644783a1c701",
+      "title": "Reset GPS to 2026.12 default settings",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "OTHER",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "GPS",
+        "GPS_Rescue"
+      ],
+      "author": "Betaflight",
+      "priority": 0
+    },
+    {
       "fullPath": "presets/2026.12/other/saturn_fpv_bf_setup.txt",
-      "hash": "fa451165014b493eaa8cb97fb7a28b387566587ff962f1d025219cf688ef4754",
+      "hash": "31a9f39efc19cea8460199fcd23d09f1cbb7cd1040558335096c8e24a63fbd6f",
       "title": "Saturn FPV Setup",
       "firmware_version": [
         "2026.12"
@@ -3274,6 +4484,114 @@
       ],
       "author": "Saturn FPV",
       "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/rates/AOS_rates.txt",
+      "hash": "328b43ac3d5f1f29ef7855c034b882bf05e9c009a32cc5ad84113f497fb0b5aa",
+      "title": "AOS Rates",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RATES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "youtube",
+        "aos",
+        "freestyle",
+        "cinematic",
+        "chris",
+        "rosser"
+      ],
+      "author": "Chris Rosser",
+      "priority": 10000
+    },
+    {
+      "fullPath": "presets/2026.12/rates/defaults.txt",
+      "hash": "41c2c20c810ebea08d084d2bbc9de2320c02780c9e8b0b537da4885d473b9ab0",
+      "title": "Default rates",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RATES",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "rates",
+        "actual"
+      ],
+      "author": "Betaflight",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/rates/FaderFPV.txt",
+      "hash": "4b64dce005ddaaaa23e6e44d66161b54ec837150d50c30bfda3f750b5c0415e1",
+      "title": "Nicholas Young Rates",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RATES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "fader fpv",
+        "secretfader",
+        "nicholas young",
+        "fictive flame"
+      ],
+      "author": "Nicholas Young (Fader FPV)",
+      "priority": 10000
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/crsf/crsf_50hz.txt",
+      "hash": "a66f1126dac4a494cf584420148a56d55bc64504e7bec67807c0d2cf18f1c5c3",
+      "title": "CRSF - Fixed 50Hz",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "CRSF",
+        "ELRS",
+        "ExpressLRS",
+        "Crossfire",
+        "Tracer",
+        "TBS",
+        "fixed",
+        "50Hz",
+        "rc",
+        "rx",
+        "link",
+        "smoothing"
+      ],
+      "author": "ctzsnooze, Ivan Efimov (Limon), SupaflyFPV",
+      "force_options_review": true,
+      "priority": 10000000000
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/crsf/crsf_auto.txt",
+      "hash": "b0513cd6e02dda689753679768e9e7af7c62f91709c8ca41813338a026d0fe8f",
+      "title": "CRSF - ExpressLRS, Crossfire or Tracer",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "CRSF",
+        "ELRS",
+        "ExpressLRS",
+        "Crossfire",
+        "Tracer",
+        "TBS",
+        "automatic",
+        "rc",
+        "rx",
+        "link",
+        "smoothing"
+      ],
+      "author": "ctzsnooze, Ivan Efimov (Limon), SupaflyFPV, Sugar K",
+      "force_options_review": true,
+      "priority": 10000000000
     },
     {
       "fullPath": "presets/2026.12/rc_link/defaults.txt",
@@ -3295,6 +4613,188 @@
         "rc_smoothing"
       ],
       "author": "Betaflight",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/dji/DJI_Normal.txt",
+      "hash": "efc74ce689913d227ec0895997d4da4d2c88a111cbe3f4d046b41c24b2571a4e",
+      "title": "DJI Normal",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "DJI",
+        "rc",
+        "link",
+        "transmitter"
+      ],
+      "author": "UAV Tech (Mark Spatz)",
+      "force_options_review": true,
+      "priority": 10000000000
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/dji/DJI_SBUS_Fast.txt",
+      "hash": "bd7bbed6923e2646ce114aeaccca26213192e570bb76a4a5117e77e8d288bfd8",
+      "title": "DJI SBUS FAST",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "DJI",
+        "rc",
+        "link",
+        "SBUS fast"
+      ],
+      "author": "UAV Tech (Mark Spatz)",
+      "force_options_review": true,
+      "priority": 10000000000
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/frsky/frsky_sbus_fport.txt",
+      "hash": "7fab0e6e024e20d1864a9fbfca011d1074e64d375031d4dc40317a95d6c85f7b",
+      "title": "FrSky Sbus or FPort",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "frsky",
+        "sbus",
+        "fport",
+        "9ms",
+        "111hz",
+        "rc",
+        "link",
+        "smoothing"
+      ],
+      "author": "ctzsnooze",
+      "force_options_review": true,
+      "priority": 10000000000
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/generic/50hz_cinematic.txt",
+      "hash": "0ac14410db91175aff5f7f1d3e92d542b6cea8ee2fa580177fc78f1552686424",
+      "title": "Generic 50Hz Cinematic",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "50Hz",
+        "20ms",
+        "rc",
+        "rx",
+        "link",
+        "smoothing"
+      ],
+      "author": "Ivan Efimov (Limon)",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/generic/50hz_freestyle.txt",
+      "hash": "706604461afef7e10464dff7c31cc5570db2f29f77342090a30753008cfa465f",
+      "title": "Generic 50Hz Freestyle",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "50Hz",
+        "20ms",
+        "rc",
+        "rx",
+        "link",
+        "smoothing"
+      ],
+      "author": "Ivan Efimov (Limon)",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/generic/50hz_hd_freestyle.txt",
+      "hash": "6391d0ddbbf124fcb6381f8ae6108ef832e5a9d7c9f491940388bb40be74411f",
+      "title": "Generic 50Hz HD Freestyle",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "50Hz",
+        "20ms",
+        "rc",
+        "rx",
+        "link",
+        "smoothing"
+      ],
+      "author": "Ivan Efimov (Limon)",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/generic/50hz_race.txt",
+      "hash": "c61e155d54e3ff2dbeb2e80bc16b2c68f5840d291103416c2e3c4d4fe7a234ad",
+      "title": "Generic 50Hz Race",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "50Hz",
+        "20ms",
+        "rc",
+        "rx",
+        "link",
+        "smoothing"
+      ],
+      "author": "Ivan Efimov (Limon)",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/generic/50hz_ultra_cinematic.txt",
+      "hash": "9ef70fe2ead26066c21e7deafb8c3998e07416c4757c2629b6d7fd5c42d0cc6d",
+      "title": "Generic 50Hz Ultra Cinematic",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "50Hz",
+        "20ms",
+        "rc",
+        "rx",
+        "link",
+        "smoothing"
+      ],
+      "author": "Ivan Efimov (Limon)",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/generic/auto_cinematic.txt",
+      "hash": "7dc87c4df33b3f7b7870f258d5f3225a0314117df57589058547b48f5248ab77",
+      "title": "Automatic RC Smoothing - Cinematic",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "automatic",
+        "detected",
+        "rc",
+        "rx",
+        "link",
+        "smoothing",
+        "cinematic"
+      ],
+      "author": "Ivan Efimov (Limon)",
       "priority": 0
     },
     {
@@ -3382,6 +4882,590 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/2026.12/rc_link/generic/auto_ultra_cinematic.txt",
+      "hash": "0442e7c30e463e3b4bdf66b9e4ed94cd4ecf47d73315a435daae16784ca9bccd",
+      "title": "Automatic RC Smoothing - Ultra Cinematic",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "automatic",
+        "detected",
+        "rc",
+        "rx",
+        "link",
+        "smoothing",
+        "ultra",
+        "cinematic"
+      ],
+      "author": "Ivan Efimov (Limon)",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/ghost/ghost_auto.txt",
+      "hash": "276fd40e74cdd501f26edc10521c53f9129435836c7fa05a755ebde140e2c7b3",
+      "title": "IRC Ghost - Automatic RC Smoothing",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "IRC",
+        "ImmersionRC",
+        "Ghost",
+        "GHST",
+        "automatic",
+        "rc",
+        "rx",
+        "link",
+        "smoothing"
+      ],
+      "author": "Ivan Efimov (Limon)",
+      "force_options_review": true,
+      "priority": 10000000000
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/ghost/long_range.txt",
+      "hash": "b3d89263801fd20241f0fe2fe2c1ff329c1ede5a27a5d3028b9848993c06f1d1",
+      "title": "IRC Ghost (Long Range)",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "15Hz",
+        "Long Range",
+        "ghost",
+        "rc",
+        "rx",
+        "link",
+        "ghost",
+        "IRC",
+        "GHST",
+        "immersionRC",
+        "immersion"
+      ],
+      "author": "Ivan Efimov (Limon)",
+      "priority": 10000000000
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/redpine/redpine_666hz.txt",
+      "hash": "efc737ac3fb97bd07907483c6e21d98e151605836f9d9a5f7bbbe209537a9796",
+      "title": "Redpine 666Hz",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "Redpine",
+        "rc",
+        "link",
+        "666Hz"
+      ],
+      "author": "ctzsnooze",
+      "force_options_review": true,
+      "priority": 10000000000
+    },
+    {
+      "fullPath": "presets/2026.12/rc_link/redpine/redpine_mpm.txt",
+      "hash": "52a63269ab10c02bb7bd70351c9691bbd12fb2b652679c0cb75ea6bd55380a3a",
+      "title": "Redpine MPM",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "Redpine",
+        "rc",
+        "link",
+        "666Hz"
+      ],
+      "author": "ctzsnooze",
+      "force_options_review": true,
+      "priority": 10000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_3.5_tune.txt",
+      "hash": "97886a2e19a427c1e1152d9ba4ecc16d3f284a4a57071f4bad347c1a80bfd39d",
+      "title": "AOS 3.5 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "3.5"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_4_tune.txt",
+      "hash": "186e93c4856ce8a20390dc492d9ddd73cddc86ff76719c049b2e19f0d804daa8",
+      "title": "AOS 4 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "4"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_5.5_tune.txt",
+      "hash": "7e2559ba73c6ebd3b90ab6528a67355e30ba4c9e0673af0b1264738d92ecdd85",
+      "title": "AOS 5.5 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "5.5"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_5_tune.txt",
+      "hash": "f8abce2815fdb4ebf3dccf153d67ed09907d14bf721c7b747bcaabc643cedb37",
+      "title": "AOS 5 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "5"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_65mm_tune.txt",
+      "hash": "119742ab1c766dd98d52275d9dd0473e270851f4bbbb0ca03a017cc529d7bec2",
+      "title": "65mm Tiny whoop tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "65mm",
+        "tiny",
+        "whoop"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_6_tune.txt",
+      "hash": "516ed2254d26be0e281e90ea5d74ba01c3d8c70e5772d14b8a96d4b124691976",
+      "title": "AOS 6 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "6"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_7_tune.txt",
+      "hash": "63f7a2f451527e01642a0631098b9193956251a381c28fd3029a4a6eebc41060",
+      "title": "AOS 7 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "7"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_cine20_tune.txt",
+      "hash": "f030c0f53a95939374f47fa93fbc08e57018485bbf0c673626445731d6cc61cb",
+      "title": "AOS Cine20 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "cine",
+        "20"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_cine25_tune.txt",
+      "hash": "a7febad53f437b3acf42739717d5fd2c8f8ff645c1f49c3db0dae36f57c8ebf8",
+      "title": "AOS Cine25 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "cine",
+        "25"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_cine30_tune.txt",
+      "hash": "80798531b5c541d76f9fcbfe576ee85749d69afdc3bf597e5d7a3af5649696cb",
+      "title": "AOS Cine30 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "cine",
+        "30"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_cine35_tune.txt",
+      "hash": "9fe865326330d69bfbaf50f0de72707f4887369f87e20689384e3d80923e9ab2",
+      "title": "AOS Cine35 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "cine35"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_cine40_tune.txt",
+      "hash": "8db611b973b165694620193cbb5ef270ad64faec66b6cf197180e0240ab0ad9e",
+      "title": "AOS Cine40 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "cine",
+        "40"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_cine80_tune.txt",
+      "hash": "9152e274a8d208bb4c0ddd44313c26ab0afabcb43a0f12cd8762d6311eaf2db7",
+      "title": "AOS Cine80 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "cine80"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_hdzero_aio5_65mm.txt",
+      "hash": "d1a76f6eb7d75508e88e281c9621cbd6e17c385bda6217ff36f411cea7165a82",
+      "title": "HDZERO AIO5 65mm Whoop tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "65mm",
+        "tiny",
+        "whoop",
+        "hdzero",
+        "aio",
+        "aio5"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_hs5_tune.txt",
+      "hash": "578fbe66f52a40dcc3d860d7bfdc46b40a38b1a02f57eba1840dbb10afea1e07",
+      "title": "AOS HS5 200mph tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "HS5"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_lr5_tune.txt",
+      "hash": "ed56e8dd51562fadf9023a81f9f85a7bcbf9331577af8109765ecd3958987d1e",
+      "title": "AOS LR5 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "lr5"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_t3_tune.txt",
+      "hash": "6806506188aff51351cbc30ff42eede03e9c618a5167fc2ba9bd12e583807250",
+      "title": "AOS T3 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "T3",
+        "3"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_ul10_tune.txt",
+      "hash": "4d6bb19fbc82d2ad506b4d2dc9f0fc96b8e6c3916f53ca24a7162cc128241a31",
+      "title": "AOS UL10 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "ul10"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_ul5_tune.txt",
+      "hash": "8fcff7d65b50be50ea164386ee581e0dc04fe2387b9a9ccfaf1384ef277982cc",
+      "title": "AOS UL5 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "ul5"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_ul7_tune.txt",
+      "hash": "c71129577ee3a2dcb55a7ee5c98717f795a7a7b37e006404b4fe846fdb500722",
+      "title": "AOS UL7 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "ul7"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/aos_rc/aos_ul8_tune.txt",
+      "hash": "3fb064fc7633d8af8e6bb11671c98fcde8f704cdd2f75cb0417bbf12bdc5c165",
+      "title": "AOS UL8 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "ul8"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/blackbird_nextlevel.txt",
+      "hash": "211c77c38cd0cfd736680e55f9eb3056d7cf2cb27762d10b6e3c74a584da11ef",
+      "title": "Black Bird FPV | Next Level",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "Black Bird FPV",
+        "Blackbird",
+        "Next Level",
+        "SBANG",
+        "6S",
+        "Freestyle",
+        "5 inch",
+        "5\""
+      ],
+      "author": "Black Bird FPV (Tune) / Saturn FPV (Preset)",
+      "priority": 1000000000000
+    },
+    {
       "fullPath": "presets/2026.12/tune/defaults.txt",
       "hash": "31b16ee2074045906c5244d5258e327d893259e89f3e94326f5ffb871fbfa2df",
       "title": "Betaflight 2026.12 TUNE defaults",
@@ -3400,6 +5484,197 @@
       ],
       "author": "Betaflight",
       "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.12/tune/Funkolius_Basher_X_Frame.txt",
+      "hash": "1802e2341b9467840c66344b219f92e236d3f07e36c5892dd9c7ad95d63937de",
+      "title": "Funkolius - Basher X Frame",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "freestyle",
+        "basher",
+        "x-frame",
+        "funky",
+        "Funkolius"
+      ],
+      "author": "Funkolius",
+      "force_options_review": false,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/Funkolius_Impetus_Frame.txt",
+      "hash": "4b41d4b112a502c0306a20374b1700e4ddbafcc4f193bd03ca40aeb46849cbd0",
+      "title": "Funkolius - Impetus 2 Frame",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "freestyle",
+        "impetus 2",
+        "impetus",
+        "micro",
+        "2 inch",
+        "2 in",
+        "2\"",
+        "2.2 inch prop",
+        "frame",
+        "Funkolius"
+      ],
+      "author": "Funkolius",
+      "force_options_review": false,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/Karate/tiny_karate_2026txt.txt",
+      "hash": "aef23f9dc1cafa6511cbd542df1c4b5253429afcaef4dd8b516864d58d0fce70",
+      "title": "Tiny Karate 2026.12",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "OFFICIAL",
+      "keywords": [
+        "karate",
+        "race",
+        "533",
+        "3 inch",
+        "3\"",
+        "sugarK",
+        "shames",
+        "tiny",
+        "trainer",
+        "spec",
+        "tinyTrainer"
+      ],
+      "author": "sugarK",
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/supafly_fpv/SupaflyFPV_Freestyle_3_4_Inch_EasyTune.txt",
+      "hash": "1aab4a99b191def9a732201f74bec2658e5a6a8476797b219c0ccc6b6a82da68",
+      "title": "SupaflyFPV Freestyle 3/4 Inch",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "OFFICIAL",
+      "keywords": [
+        "Supafly",
+        "SupaflyFPV",
+        "4S",
+        "6S",
+        "Freestyle",
+        "3 inch",
+        "4 inch",
+        "3\"",
+        "4\""
+      ],
+      "author": "SupaflyFPV",
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/supafly_fpv/SupaflyFPV_Freestyle_5_Inch_EasyTune.txt",
+      "hash": "11fd5cbeb60b16d3e6fe8e8aafdd452c45cfc3c40efee7ccddbd07fca271dfb6",
+      "title": "SupaflyFPV Freestyle 5 Inch",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "OFFICIAL",
+      "keywords": [
+        "Supafly",
+        "SupaflyFPV",
+        "4S",
+        "6S",
+        "Freestyle",
+        "5 inch",
+        "5\""
+      ],
+      "author": "SupaflyFPV",
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/supafly_fpv/SupaflyFPV_Freestyle_6_and_EasyTune.txt",
+      "hash": "fba4e7d0b8b42f27713944d5b72cd72ce03ad212a87a461f9d76a1d891a2e42f",
+      "title": "SupaflyFPV Freestyle 6 Inch",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "OFFICIAL",
+      "keywords": [
+        "Supafly",
+        "SupaflyFPV",
+        "4S",
+        "6S",
+        "Freestyle",
+        "6 inch",
+        "6\""
+      ],
+      "author": "SupaflyFPV",
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/supafly_fpv/SupaflyFPV_Freestyle_7_Inch_EasyTune.txt",
+      "hash": "360121db38af41ff7fd39b1423e735662f28b87de06e26df0097375dfbf1ca56",
+      "title": "SupaflyFPV Freestyle 7 Inch",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "OFFICIAL",
+      "keywords": [
+        "Supafly",
+        "SupaflyFPV",
+        "4S",
+        "6S",
+        "Freestyle",
+        "7 inch",
+        "7\""
+      ],
+      "author": "SupaflyFPV",
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/uav_tech/UAV_tech_10in.txt",
+      "hash": "d8f6b40c293a62002c8cc1e8d635f7a75ad49245593172028cc456da5a3c3aff",
+      "title": "UAV Tech - 10\" (1400-1700g | 31xx motors)",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "4S",
+        "6S",
+        "10in",
+        "10\"",
+        "freestyle"
+      ],
+      "author": "UAV Tech (Mark Spatz)",
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.12/tune/uav_tech/UAV_tech_GoFilm20.txt",
+      "hash": "a83478a5bc1b93ff01b53d544acae239c7c5246bc2e619410ed0209dc3f5d227",
+      "title": "Caddx BNF Gofilm 20",
+      "firmware_version": [
+        "2026.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "Caddx",
+        "Gofilm20"
+      ],
+      "author": "UAV Tech (Mark Spatz)",
+      "priority": 1000000000000
     },
     {
       "fullPath": "presets/2026.6/filters/aos_rc/aos_3.5_filters.txt",
@@ -3810,6 +6085,224 @@
       "priority": 100
     },
     {
+      "fullPath": "presets/2026.6/filters/basic_no_rpm_clean.txt",
+      "hash": "37684e269641b9da12e3ce4a3d523fb6e6370d2c64d8076577e728023760f49c",
+      "title": "2026.6 Filter settings for CLEAN build WITH NO RPM FILTERING.",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "filtering",
+        "clean",
+        "no rpm",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/basic_no_rpm_noisy.txt",
+      "hash": "28855720c00208260b26d69da515455ac0771b16482555e2677621705cc14f05",
+      "title": "2026.6 Filter settings for NOISY build WITH NO RPM FILTERING.",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "filtering",
+        "noisy",
+        "no rpm",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/basic_no_rpm_normal.txt",
+      "hash": "2458afa4675322d34f5bdf57c1f753d510671b8fcfe2382e39d927d1c72efffb",
+      "title": "2026.6 Filter settings for NORMAL build WITH NO RPM FILTERING.",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "filtering",
+        "normal",
+        "no rpm",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/basic_no_rpm_very_clean.txt",
+      "hash": "c0abc8352e5f2bfa700a5a0bd8780a1f50201405374d029c228bf13307b1d838",
+      "title": "2026.6 Filter settings for VERY CLEAN build WITHOUT RPM FILTERING.",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "no rpm",
+        "filter",
+        "filters",
+        "filtering",
+        "very clean",
+        "very",
+        "clean",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/basic_no_rpm_very_noisy.txt",
+      "hash": "2d8ad61f807d46a7faeac3aa2948da687e8d97984f3c946db943f28473ad99b5",
+      "title": "2026.6 Filter settings for VERY NOISY build WITH NO RPM FILTERING.",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "very noisy",
+        "very",
+        "noisy",
+        "no rpm",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/basic_rpm_clean.txt",
+      "hash": "8118f3be967e3220ed1a99a02f5804a3c61f357d52c69e1c6e2122a982d6f9c3",
+      "title": "2026.6 Filter settings for CLEAN build with RPM FILTERING.",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "DShot telemetry",
+        "filter",
+        "filters",
+        "clean",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/basic_rpm_noisy.txt",
+      "hash": "00e92953fcd4915f72a97f8a1be2fce940397a53e16a2ed63907d356e1144551",
+      "title": "2026.6 Filter settings for NOISY build with RPM FILTERING.",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "DShot telemetry",
+        "filter",
+        "filters",
+        "noisy",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/basic_rpm_normal.txt",
+      "hash": "ba2fb7f86bea75825ca8f1dbeab214961d1768191db953a4ea09b59f42d33298",
+      "title": "2026.6 Filter settings for NORMAL build with RPM FILTERING.",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "DShot telemetry",
+        "filter",
+        "filters",
+        "normal",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/basic_rpm_very_clean.txt",
+      "hash": "f6cc645bfef99bd7e12e972f7d3491caed8922a8312b07881cf61908cced8b93",
+      "title": "2026.6 Filter settings for VERY CLEAN build with RPM FILTERING.",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "filter",
+        "filters",
+        "filtering",
+        "very clean",
+        "very",
+        "clean",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/basic_rpm_very_noisy.txt",
+      "hash": "59a22419dfc0e2c333248341e0372507407404e866e9970a191b98b9f2f4e119",
+      "title": "2026.6 Filter settings for VERY NOISY build with RPM FILTERING.",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "OFFICIAL",
+      "keywords": [
+        "rpm",
+        "filter",
+        "filters",
+        "filtering",
+        "very",
+        "noisy",
+        "very noisy",
+        "hot",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Betaflight",
+      "priority": 100
+    },
+    {
       "fullPath": "presets/2026.6/filters/defaults.txt",
       "hash": "451ab11bcda2d1ce7b34e96b4bf49a18240a48dd7a76c1c8cd7a2311fe772d7f",
       "title": "Default 2026.6 Filter settings",
@@ -3825,6 +6318,28 @@
         "reset"
       ],
       "author": "Betaflight",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/rubberquads/squirrel_35_filter.txt",
+      "hash": "22031fd5522a9a143a2ce2260231d9fa8a72f2df3cfac9091f9ee37cc7aa8e64",
+      "title": "2026.6 Filter settings for the RubberQuads Squirrel 35 (with RPM FILTERING).",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "rubberquads",
+        "squirrel",
+        "DShot telemetry",
+        "filter",
+        "filters",
+        "clean",
+        "basic",
+        "betaflight"
+      ],
+      "author": "Volker Göschl-Covrljan",
       "priority": 100
     },
     {
@@ -3923,8 +6438,27 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/2026.6/osd/YarosFPV_DJI_O3_OSD.txt",
+      "hash": "e0cb07e9059c9bf6498aa7f77dc42a1a67f99006a6444e5c1ae15976a963a0ae",
+      "title": "Yaros FPV HD OSD",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "DJI",
+        "HD",
+        "HDOSD",
+        "OSD",
+        "YAROSFPV"
+      ],
+      "author": "YarosFPV (Yaroslav Syubayev)",
+      "priority": 0
+    },
+    {
       "fullPath": "presets/2026.6/other/blackbox_disable.txt",
-      "hash": "ffc34b318c78ff078bf8d7767d8b95b0347e4d0c6f27fdfa2d1f6244d13f0d10",
+      "hash": "0839af25dc67637ae25528531c48234683f889bb7172fee6e37713438d4ca142",
       "title": "2026.6 Blackbox disable settings",
       "firmware_version": [
         "2026.6"
@@ -3942,6 +6476,43 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/2026.6/other/reset_3d.txt",
+      "hash": "37849e188a828f54e5ce0c7f68341c53627048c418838bc24dd1f2ecf8aa94ed",
+      "title": "Reset 3D settings to 2026.6 default settings",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "OTHER",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "3d",
+        "upside down"
+      ],
+      "author": "Betaflight",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.6/other/reset_blackbox.txt",
+      "hash": "19eace9b9982a4b72f106dbd753a1940767a034810bef4c438e1a4cee18d4281",
+      "title": "Reset 2026.6 Blackbox settings",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "OTHER",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "blackbox",
+        "logging",
+        "log"
+      ],
+      "author": "Betaflight",
+      "priority": 0
+    },
+    {
       "fullPath": "presets/2026.6/other/reset_gps.txt",
       "hash": "d5c9261f1903a0800cdd112a085817f3beb2d3db25ad6dfcd8804476db2fca2d",
       "title": "Reset GPS to 2026.6 default settings",
@@ -3955,6 +6526,42 @@
         "reset",
         "GPS",
         "GPS_Rescue"
+      ],
+      "author": "Betaflight",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.6/other/reset_launch_mode.txt",
+      "hash": "b7af2a111b59323778f0326ded7ed56b519be26c4ff181910e8d78f1ecf2fa4c",
+      "title": "Reset Launch Mode settings",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "OTHER",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "names",
+        "launch",
+        "launch_mode"
+      ],
+      "author": "Betaflight",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.6/other/reset_stats.txt",
+      "hash": "b493aac0e683798fdaee129fa6e1e70a1303cb5ed07f84b71a94156f1aba6137",
+      "title": "Reset 2026.6 Stats",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "OTHER",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset statistics",
+        "stats"
       ],
       "author": "Betaflight",
       "priority": 0
@@ -5151,6 +7758,101 @@
       "priority": 1000000000000
     },
     {
+      "fullPath": "presets/2026.6/tune/uav_tech/UAV_tech_6-7in.txt",
+      "hash": "ec99e2c4dbe9c264441514688cb5a21773ed2cf20896a54fae15a4b4ab7043b0",
+      "title": "UAV Tech - 6\"/7\" (750-1000g AUW)",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "4S",
+        "6S",
+        "6in",
+        "7in",
+        "6\"",
+        "7\"",
+        "freestyle",
+        "long range"
+      ],
+      "author": "UAV Tech (Mark Spatz)",
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/uav_tech/UAV_tech_8-9in.txt",
+      "hash": "80f54af791e2e216b8769e16bb8de49144a52eed3731bc496e8aeb10e7249ad2",
+      "title": "UAV Tech - 8\"/9\" (1000-1400 AUW)",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "4S",
+        "6S",
+        "8in",
+        "9in",
+        "8\"",
+        "9\"",
+        "freestyle",
+        "long range"
+      ],
+      "author": "UAV Tech (Mark Spatz)",
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/uav_tech/UAV_tech_Cinelifter_8-9in.txt",
+      "hash": "9c30a205f80b453048e37a9bb7ae16f362fb4b461da1dac5526866c56507df14",
+      "title": "UAV Tech - Cinelifter (8\"/9\" >2,000g AUW)",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "6S",
+        "8S",
+        "8in",
+        "9in",
+        "8\"",
+        "9\"",
+        "cinelifter"
+      ],
+      "author": "UAV Tech (Mark Spatz)",
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/uav_tech/UAV_tech_Cinelog.txt",
+      "hash": "9e985c010a2908ccca72d3d9d021805508e85f9b9b0c133370cb8436da1fff35",
+      "title": "UAV Tech - Cinelog (250-300g AUW)",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "CineLog"
+      ],
+      "author": "UAV Tech (Mark Spatz)",
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/uav_tech/UAV_tech_Cinewhoop.txt",
+      "hash": "f4b7950da5bc379a8695b5a5020470cb77b8a9049d211918b28605f1a85d160e",
+      "title": "UAV Tech - Cinewhoop",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "cinewhoop"
+      ],
+      "author": "UAV Tech (Mark Spatz)",
+      "priority": 1000000000000
+    },
+    {
       "fullPath": "presets/2026.6/tune/uav_tech/UAV_tech_GoFilm20.txt",
       "hash": "b54dbba693dbd3c42432175d9b88ff3f8641c6d836ba78a973cb9e04ab661d17",
       "title": "Caddx BNF Gofilm 20",
@@ -5162,6 +7864,21 @@
       "keywords": [
         "Caddx",
         "Gofilm20"
+      ],
+      "author": "UAV Tech (Mark Spatz)",
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/uav_tech/UAV_tech_Whoop.txt",
+      "hash": "18270bbfbb82bb3a28bd7521651de81ecddb1474cbf5e532630fae478499f554",
+      "title": "UAV Tech - Whoop (1S & 2S)",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "whoop"
       ],
       "author": "UAV Tech (Mark Spatz)",
       "priority": 1000000000000
@@ -5628,7 +8345,7 @@
     },
     {
       "fullPath": "presets/4.3/other/reset_blackbox.txt",
-      "hash": "c2791cc94bf8dcd84e5581b76074a126df6db87b8d1eb08d707b10a9801e426a",
+      "hash": "adc1e2cacf8d54f256f0017224600a21af58fba24d292142e3c9bff6b1b62121",
       "title": "Reset 4.3 Blackbox settings",
       "firmware_version": [
         "4.3",
@@ -5648,11 +8365,14 @@
     },
     {
       "fullPath": "presets/4.3/other/reset_camera_control.txt",
-      "hash": "1331d557cfcc348b8bbb2d78cd688563ceba66e713ece02f583aade1cfa435ac",
+      "hash": "735348a9f24478a5c54e5209c14bb5e33d1e7f983e038c800bc68db70e99bb99",
       "title": "Reset Camera Control settings",
       "firmware_version": [
         "4.3",
-        "4.4"
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "OTHER",
       "status": "OFFICIAL",
@@ -5845,12 +8565,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/533.txt",
-      "hash": "e92d66aba44c7137dd58a8a300db4aa78ffeeaab900a577b8a0523e4045d059c",
+      "hash": "8016a6d94d64fb0c1dbc49d8710d13a0d04d58580fa13f216293b4104c82b4da",
       "title": "533 racing rates",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -5867,12 +8589,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/Bardwell.txt",
-      "hash": "e6b2324edc8d7b670e4b36c77f9f95f81ca1b73284c8a226542da33e83db84ec",
+      "hash": "83700ae2330851121ff1ed9197c5203c8bb63611377fc111e6925d0c61885350",
       "title": "Joshua Bardwell rates",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -5906,12 +8630,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/Botgrinder.txt",
-      "hash": "e3f91b61d07fc81d185c55b08d49af5513357dd50c6eb2a7f4817c79c8be3555",
+      "hash": "ff45a7e6983f4fd6a635056e12c11ed0901dac131efa7ae82b391f36f614f2da",
       "title": "BOTGRINDER rates",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -5926,12 +8652,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/CGo.txt",
-      "hash": "2191ad344bfdd62e62995077238163bfcd38ad1eb1390c4fbdbb48ffb92c478c",
+      "hash": "2603e2313db6d04aab076c8491f54d5b9b004f50e51ef1b385cf28784ad69d80",
       "title": "CGo race rates",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -5947,12 +8675,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/Chief.txt",
-      "hash": "75f5e1166714f90eb8fdff13a2e0ff05933aebcc6014822774c3cc5ae498f537",
+      "hash": "d8351d138c7a166fc406395798059cc52a9d1cd866b23f5490d1698393da7ca9",
       "title": "Chief race/freestyle rates",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -5969,12 +8699,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/ctzsnooze_race.txt",
-      "hash": "ea30ad86e7f69464ec4705987c5d2ee46a7779ea0530efd1815d43dd695b2452",
+      "hash": "d33094113605ececa7028671ff07a71b3ab785bd3e0dbfc79ea8da23aadbc7c6",
       "title": "race rates by ctzsnooze",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "OFFICIAL",
@@ -6005,12 +8737,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/Directory_freestyle.txt",
-      "hash": "b28e7534dfce8e48edb00cf64f8738bab34140574d4d0c4a7dbb57af6d2a3983",
+      "hash": "3e32b609eb5457bc369fb6abd15ad2193f8d02e1f5e5302380aaf8c0f5865fbc",
       "title": "Directory freestyle rates",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -6022,12 +8756,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/Feisar_freestyle.txt",
-      "hash": "db928d717ac972c5a934d94cefde6385d289498d830149258290ad21183aed4a",
+      "hash": "91f0938b445bfc6231896de3eeaf249779fcab17fb0376844d1a013acffbe820",
       "title": "Feisar freestyle rates",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -6062,12 +8798,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/Headsup.txt",
-      "hash": "01dae2ccd90e9d3568ce7b762dc768a0f4b79189e2e2ad064d76bb76a6bccb58",
+      "hash": "074ffa72c5cc7cc308ed0c42d5ca2605715a1f43adbbaa1bf33588e27a7cc8fc",
       "title": "Headsup racing rates",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -6085,12 +8823,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/illusionfpv_freestyle.txt",
-      "hash": "78018d0bf3f590196a091954db05fa11fbb6078d4f3c059263b2cf631e620441",
+      "hash": "a9eed0d500524e555264321188609af9d1a267289f1b6a0b490862498913b5f3",
       "title": "freestyle rates by IllusionFpv",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "OFFICIAL",
@@ -6105,12 +8845,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/limon.txt",
-      "hash": "cb90500f13b9fe6f60699a42f52cc4d1961d7463c550f54f6377cf1255e8b8d4",
+      "hash": "45a0800e5d5b442427e61e181e53d8ec8111b1c94e2999ca31cf3fc90c081210",
       "title": "Limon racing rates",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "OFFICIAL",
@@ -6128,12 +8870,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/MinChan.txt",
-      "hash": "6b15f060d7b86f40a1a7f98bb002388ff6b0d0ea606d6eed9ae4a07a43607d18",
+      "hash": "b41a4bf763fad6fc71165e12f4083eaf5d20287efabe956145c049fc6fe93421",
       "title": "MinChan Kim racing rates",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -6148,12 +8892,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/mouseFreestyle.txt",
-      "hash": "3b3e1e0c76ca4e99057bf76e2da372c9dd6a78a0b63b9035ec3091cfae902523",
+      "hash": "18428563babe847172dcf7d41fb5d1314d330f59b1fc23c7417e1960e89eb7da",
       "title": "mouseFPV Freestyle Rates",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -6165,12 +8911,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/Nice.txt",
-      "hash": "57b63aba69df351213cf628fc6d7b4a4d19ba85fa03bef2adabfff72d3f77503",
+      "hash": "0ac99aef3ff702d3116897736b958c3d286bedd8d1b6bda60ea5f41fb2e490b9",
       "title": "Rates by picky Mr Nice (Grower)",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -6191,12 +8939,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/StingersSwarm.txt",
-      "hash": "9f120800b9c857dd3b9768e8aea11e13e8bae7755c5beb1bec0eee26c805c59c",
+      "hash": "720420c1345dd22105f08df26aaf9bceb9e7d0f58e2b2bf4cd0d14d61ee08c5e",
       "title": "Stingers Swarm freestyle rates",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -6276,12 +9026,14 @@
     },
     {
       "fullPath": "presets/4.3/rates/Vanover.txt",
-      "hash": "e4a5fd2cb9b6ac42511606a1e87340ab01d6d1dd78933bc1a96965e5c1188f26",
+      "hash": "3b2915c5d12380c6c68fb75fabbb43abf98d27de18011d17b46fe5eec066fdb1",
       "title": "Vanover racing/freestyle rates",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -7940,7 +10692,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/AKK_FX2_Dominator_2W.txt",
-      "hash": "5255189d0bfdc5f3297f913b0f1ca13dcd231e367a3b38c1b41083c86ba857d4",
+      "hash": "3cb0eacf8258ac26566c9f79198bc9507db7a034cd50c57cc22141f9744a3192",
       "title": "AKK FX2-Dominator VTX Table",
       "firmware_version": [
         "4.2",
@@ -7948,7 +10700,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -7986,7 +10739,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/darwinfpv_vtx_25-200-400-600.txt",
-      "hash": "745c674187a309cf77676805d16c77a72348ce37fe7cd545c7de73fea7a59cd2",
+      "hash": "d00951391d625fd70c5f8b9e8dd450156a0f8029eccbc5200fd8a22d0311c729",
       "title": "DarwinFPV 25/200/400/600mW VTX Table",
       "firmware_version": [
         "4.2",
@@ -7994,7 +10747,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8012,14 +10766,15 @@
     },
     {
       "fullPath": "presets/4.3/vtx/defaults.txt",
-      "hash": "e44f206fa376e9a0ba1168f6dfbbe56974ee2914b735ac61ee2e094ec73cd7d5",
+      "hash": "3e9594632c78894a09ee17ad0c456f78c1ee68173e1357a2d6a625885cf37fca",
       "title": "Default 4.3 VTX settings",
       "firmware_version": [
         "4.3",
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "OFFICIAL",
@@ -8034,14 +10789,15 @@
     },
     {
       "fullPath": "presets/4.3/vtx/defaults_vtx_tables.txt",
-      "hash": "744596acd0bd83c18bd80fc1612a4141807eb547fad0814273fc07b31a93d56d",
+      "hash": "12836348d521c25e595e43d8524834b0b30a20942eda5d18e0cfac945ad000e3",
       "title": "Default 4.3 VTX table settings",
       "firmware_version": [
         "4.3",
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "OFFICIAL",
@@ -8057,7 +10813,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/diatone_mamba_ultra_1000.txt",
-      "hash": "d6b7e2022c4d17438c296e194a5993f2547b9f21d29362e87ca5d8b1e4f17dac",
+      "hash": "dc81192a5f30ddd0c3f4d905fb0349e733a4de9e2730041f395a6a71f68a7b57",
       "title": "Diatone Mamba Ultra 1000 VTX Tables",
       "firmware_version": [
         "4.2",
@@ -8065,7 +10821,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8107,7 +10864,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/Eachine_Nano_V2.txt",
-      "hash": "aaa4f5d7289f2e7082e8179fca345f383a9e38d3030d6dfcff5a2cac3c097ece",
+      "hash": "3a732bde5f418cfb4d02bea9747dd213c6a82ab1b2b2437eb172428f5568c19e",
       "title": "Eachine Nano V2 VTX Table",
       "firmware_version": [
         "4.2",
@@ -8115,7 +10872,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8138,7 +10896,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/eachine_vtx.txt",
-      "hash": "965c7efea192855cacb87417644de4719df9661f8271110cfb4dfbf566ec05b1",
+      "hash": "c581accdafef4b7db69152e0a1410a7d0b8d9aeb8552f0ed9c270a4793d65905",
       "title": "Eachine VTX Tables",
       "firmware_version": [
         "4.2",
@@ -8146,7 +10904,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8176,7 +10935,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/Foxeer_Reaper_Extreme.txt",
-      "hash": "e9ddd62bec0bba7033140d2a49311192622d7a4a2597ad11aea65a9aeb9e7987",
+      "hash": "1c6d91bb9218d22fd6fed379f7127b97e050201291594575d50f9e47e98b2b8c",
       "title": "Foxeer 5.8G Reaper Extreme 2.5W",
       "firmware_version": [
         "4.2",
@@ -8184,7 +10943,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8205,7 +10965,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/GepRC_PRO_5.8_2.5W.txt",
-      "hash": "d4f6d51124bfc16f923c216f06ae3450915cad2b33d0e84b7e8551b249690500",
+      "hash": "ddfe5795b5589fb60532174ac768f149a9dfa9c6969f0705c2d61ce78ebe629a",
       "title": "GEPRC MATEN 5.8G 2.5W VTX PRO Table",
       "firmware_version": [
         "4.2",
@@ -8213,7 +10973,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8228,7 +10989,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/GepRC_RAD_2W5.txt",
-      "hash": "10a3a5a53a5686e6f89b368c4e3d46262ad8b1254974c01c482130ed156ed4a8",
+      "hash": "a91faac716db9d1db995f470c8e93310e864ea07b33c505db3a77ec8930a5ee6",
       "title": "GEPRC RAD 5.8G 2.5W VTX Table",
       "firmware_version": [
         "4.2",
@@ -8236,7 +10997,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8252,7 +11014,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/GepRC_RAD_Mini_1W.txt",
-      "hash": "b126e82dfb9462d9cbc0ed72363d83f3b575c0f7ec99b1633dbc7d7255053886",
+      "hash": "62aeacf7f4efa838f775cbfb384db12738c95bb37bd477d80f47418a6d55f955",
       "title": "GEPRC RAD MINI 5.8G 1W VTX Table",
       "firmware_version": [
         "4.2",
@@ -8260,7 +11022,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8307,7 +11070,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/HGLRC_Zeus_800mW.txt",
-      "hash": "10ec8edc88bfbf2a4a0cf9c4b5f3b068e9cfa3e0b5071412b36a63eee1056819",
+      "hash": "b3759594ffcc298b7c93216b31ea79872bb9f92d0fb52941e05156c3194901e4",
       "title": "HGLRC Zeus 800mW VTX Table",
       "firmware_version": [
         "4.2",
@@ -8315,7 +11078,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8332,7 +11096,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/JHEMCU_1W6.txt",
-      "hash": "a135612934ff3c5ead5b63339bbd3ac7331d4a4d4b55a7e7a1f2b32e64577f68",
+      "hash": "169990255684cfc5ee111a6c158e1d2014e7f6e50ef76ca196f947a9930cf402",
       "title": "JHEMCU RuiBet Tran-3016W VTX Table",
       "firmware_version": [
         "4.2",
@@ -8340,7 +11104,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8355,7 +11120,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/JHEMCU_2W5.txt",
-      "hash": "8cec8e2b3825031c479c304fd2b6355d9d384902d946a0941aee6a08f129c9e7",
+      "hash": "92c6772a3efca8bf7d2c8a0c39d4bc790e7dc0a2dc4f33859b87b8dd84cd923a",
       "title": "JHEMCU 5.8G 2.5W VTX Table",
       "firmware_version": [
         "4.2",
@@ -8363,7 +11128,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8378,7 +11144,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/jhemcu_vtx20-600.txt",
-      "hash": "37ba92917fa631b89c51593727909527140c02989b067c869bbd73480cbbea87",
+      "hash": "f91073df8632af5ca91f9fe9825f3d71ece6008dd8643b1c1c86d2f9dfb24383",
       "title": "JHEMCU VTX20-600 5.8GHZ VTX Table",
       "firmware_version": [
         "4.2",
@@ -8386,7 +11152,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8401,7 +11168,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/JHEMCU_VTX30-800.txt",
-      "hash": "0b20262ecb3ee56cd7ece603bea58e0e5136fc37c05051db367cc2c6b34032e1",
+      "hash": "ec961f8838c691ebe5b99372536ea9e75e68b5341a25e62d6e7d5e8b02a5a44a",
       "title": "JHEMCU VTX30-800 5.8GHZ 800MW VTX Table",
       "firmware_version": [
         "4.2",
@@ -8409,7 +11176,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8424,7 +11192,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/NanoHawk.txt",
-      "hash": "5d1f1b8d89f53752171fe9344502185f9ff4ffd39cecf3e551fe5bcb51a7d79d",
+      "hash": "d3aa65bdfafc2dba6ee508c9bfa0210ac5605eae01ae36675110d56739a632ec",
       "title": "Emax NanoHawk 1S SmartAudio 2.0 VTX table",
       "firmware_version": [
         "4.2",
@@ -8432,7 +11200,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8450,7 +11219,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/OpenVTx.txt",
-      "hash": "a0cd06ac93d9680767230a851e639d73bc8ed22b353f2e1904359b49278addc1",
+      "hash": "3eea16ed6a28146a035b80c23cc268c5c39fc9d0e34d6a60575e9c55f3f8cc30",
       "title": "OpenVTx",
       "firmware_version": [
         "4.2",
@@ -8458,7 +11227,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8476,7 +11246,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/PandaRC_VT5804_BAT_2W5.txt",
-      "hash": "b58e53995cdfeaf577ee71c5662e8b7b5fef7acb9552aa01edda0613e9560251",
+      "hash": "6847f0ac397dc86a478d5b9df1e6a1e66ae889735066c090d0d1927951d115c8",
       "title": "PandaRc VT5804 BAT VTX Table",
       "firmware_version": [
         "4.2",
@@ -8484,7 +11254,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8502,7 +11273,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/rush_sa2.1_vtx_tables.txt",
-      "hash": "cf62867a90057044ac98e3c28c36457284ca877485fd7d5fdef62027d0dda7ed",
+      "hash": "fe51eadb6c7190107a873a1208014e3786247d54ab4d6500fbf390fefedd63d3",
       "title": "Rush Tiny Tank, Tank Racing, Tank Ultimate Plus/Mini/II, and Tank Solo VTX tables",
       "firmware_version": [
         "4.2",
@@ -8510,7 +11281,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8529,7 +11301,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/speedybee_tx800.txt",
-      "hash": "b4b261f5b8ab3527d73bc707a93736a73043ba20e3c6b99ea465701673f418dc",
+      "hash": "204fb3bf98f65acee91e3f4826d3660b592b92c8028373588e31d45e78759650",
       "title": "SpeedyBee TX800 VTX Tables",
       "firmware_version": [
         "4.2",
@@ -8537,7 +11309,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8552,7 +11325,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/speedybee_ultra.txt",
-      "hash": "670fd0b5c6cfb6182734f0774c8b1401e8558d566b00382fc4a136a14d4152e0",
+      "hash": "327da569e87d53292f51ae98e2c64fa2de9a7657468f5a2c2e30fda76da71774",
       "title": "SpeedyBee Ultra VTX Tables",
       "firmware_version": [
         "4.2",
@@ -8560,7 +11333,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8576,7 +11350,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/Tmotor_FT800.txt",
-      "hash": "34fab1b7d895e9d00bf10e5bbe51dd97d45a9c1993972828323c3a4ceac6f7cd",
+      "hash": "b64d7674ac1bc66220d6087d795713fc067fe2c77fbfde5183504ee660cef890",
       "title": "TMotor FT800 VTX Table",
       "firmware_version": [
         "4.2",
@@ -8584,7 +11358,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8598,7 +11373,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/tramp_nano_and_HV.txt",
-      "hash": "8e43482cff3f72aa5b254c3cfa961b7c0ea8157feefea75bc168b7b149286d63",
+      "hash": "30f6a38ddff8a369922859a988f58cc6be412f2c86422797e05a73e6a86561e6",
       "title": "IRC Tramp Nano and HV",
       "firmware_version": [
         "4.2",
@@ -8606,7 +11381,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8623,7 +11399,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/Unify_EVO_5G8_HV_SA.txt",
-      "hash": "7b64a39d6905d14248b42aaaad19c1185ef2d62a713f3f5f9b9c3244fa33dc97",
+      "hash": "ba7019c567c2725115d6b7b2d9d2a1c0a65f64d457065ead91deba5f4118dc08",
       "title": "TBS Unify EVO 5G8 (HV) - SA 2.1",
       "firmware_version": [
         "4.2",
@@ -8631,7 +11407,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8650,7 +11427,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/Unify_Pro32_DP_SA2_1.txt",
-      "hash": "d36ffaa5dafae8765431653192f8aa19a1d769f16b1c6385607659130d6d229a",
+      "hash": "0f628e1bb0cfb9b23000b7880bc515cb3ef3c20142b443cbd8ba9265fc963277",
       "title": "TBS Unify Pro32 DP SA 2.1",
       "firmware_version": [
         "4.2",
@@ -8658,7 +11435,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8676,7 +11454,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/Unify_Pro32_HV_SA2_1.txt",
-      "hash": "0c112f03c9155a37a75e969d13d45af4491665c3fe654e689ab78492bfebfc8a",
+      "hash": "6dc4dea4c6bf90d6277ab7d389705cc6b03c70847a657bc0f2c9f6e81298dc1b",
       "title": "TBS Unify Pro32 HV SA 2.1",
       "firmware_version": [
         "4.2",
@@ -8684,7 +11462,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8702,7 +11481,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/Unify_Pro32_Nano_SA2_1.txt",
-      "hash": "1cc45889075f4cd821a58bddd348acd6da2e476101d3963dff2150557433a662",
+      "hash": "70f03f52363cd8e6b5b9b6e3efea16f29da9ae69ba31bc3145ba6dc10ac7954b",
       "title": "TBS Unify Pro32 Nano - SA 2.1",
       "firmware_version": [
         "4.2",
@@ -8710,7 +11489,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8728,7 +11508,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/Unify_Pro_HV_800mw_Unify_Pro_V3_SA_2_0.txt",
-      "hash": "de63428221ad562cfc5c37806003cec7d5c587acbbf38bacb30abb287aae0091",
+      "hash": "b66144f50f55e9f977db70d93a58c33854068df1fed8354310b58d0456c9bd8e",
       "title": "TBS Unify Pro HV 800mw / TBS Unify Pro V3 (5v) SA 2.0",
       "firmware_version": [
         "4.2",
@@ -8736,7 +11516,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8753,7 +11534,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/Unify_Pro_HV_Race_Not_Race_V2_SA2_0.txt",
-      "hash": "2557ee9d1f66281aa75f38662af07ced94d6dba6bcdd013592ebe27fe31989e2",
+      "hash": "0d7d54f65895725f24ea3e45c9a15d3b3df1427fb6261fcf28d4f5705f0da045",
       "title": "TBS Unify Pro HV Race (Not Race V2) SA 2.0",
       "firmware_version": [
         "4.2",
@@ -8761,7 +11542,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8778,7 +11560,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/Unify_Pro_HV_Race_V2 _SA2_1.txt",
-      "hash": "29b6d2f354744c02df111d75f3fb337790ad4433f5495b46320b4bfdea2688e1",
+      "hash": "57ad25d242236bce083fe00522becebb0aeb20038de07dc753d84e056e3c7eb3",
       "title": "TBS Unify Pro HV Race (Not Race V2) - SA 2.0",
       "firmware_version": [
         "4.2",
@@ -8786,7 +11568,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -8803,7 +11586,7 @@
     },
     {
       "fullPath": "presets/4.3/vtx/Unify_Pro_Nano_SA2_0_lite.txt",
-      "hash": "14d2320744495a594fadac60bdf93c0b626ec427f43e9a3e04ecfe1a0fe279cb",
+      "hash": "d3555cfb42f089473815a66000d60f1aaca3ab8ea89d41e72e4b687e5149a7cf",
       "title": "TBS Unify Pro Nano (Not Pro32 Nano) SA 2.0 lite",
       "firmware_version": [
         "4.2",
@@ -8811,7 +11594,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -9121,10 +11905,13 @@
     },
     {
       "fullPath": "presets/4.4/osd/QuadMcFly_DJI_HD_OSD.txt",
-      "hash": "1bdc587fd4223c8526a7954c0b44e7bfc98a8b9d556de729d24376d06e29f3be",
+      "hash": "3e2fb2a9e91d8cd22be8947f79b374c8956ec9433bbb9af0ae66d5ed0c66d7bb",
       "title": "QuadMcFly - DJI HD OSD",
       "firmware_version": [
-        "4.4"
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "OSD",
       "status": "EXPERIMENTAL",
@@ -9241,12 +12028,14 @@
     },
     {
       "fullPath": "presets/4.4/rates/DavideFPVFreeStyle.txt",
-      "hash": "fd4151af99e2f2db4566a50591076c2e5082382fd3578095aee048fde1951251",
+      "hash": "8b7bf9b2cf7a93dbeff4bacc337bce161effe5d16696c0d6276cecaaf838ba04",
       "title": "Davide FPV Rates for Freestyle with Cinematic Option",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "COMMUNITY",
@@ -9263,12 +12052,14 @@
     },
     {
       "fullPath": "presets/4.4/rates/QuadMcFly_Freestyle.txt",
-      "hash": "e0d274ae006c7bedddb3de4e2e6e70d7ca4138cc2a29e99acad14afffe601494",
+      "hash": "4ba49191f73fa2d74bf53d39ea537b5b3e774e3b4541e706d6d53230f6bd3805",
       "title": "QuadMcFly Rates - Snappy Freestyle",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "EXPERIMENTAL",
@@ -11147,10 +13938,13 @@
     },
     {
       "fullPath": "presets/4.5/filters/ctzsnooze_race.txt",
-      "hash": "68a0b9e133e4dee6dce8d97ae82d55efca4e9d555605ef848e03107e898ad99e",
+      "hash": "9c616e74ed62601b2eb6931d196fc4e51d252d1bbf33dd06dd44454fdee1e38f",
       "title": "ctzsnooze's race filter settings",
       "firmware_version": [
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6",
+        "2026.12"
       ],
       "category": "FILTERS",
       "status": "OFFICIAL",
@@ -11184,10 +13978,13 @@
     },
     {
       "fullPath": "presets/4.5/filters/karate_array.txt",
-      "hash": "b7ff5ce7c32bf3d2061d539fe8fd6d526b48505e05d48e8c5c22ea4d54a284b7",
+      "hash": "1fdbff28e35b3b883404daf8840213b1435982172fae470fcf3d9dbf28865c4d",
       "title": "the Karate array",
       "firmware_version": [
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6",
+        "2026.12"
       ],
       "category": "FILTERS",
       "status": "OFFICIAL",
@@ -11229,10 +14026,12 @@
     },
     {
       "fullPath": "presets/4.5/leds/LED VTX  race mode.txt",
-      "hash": "9f7ff587ab9bb60c8902dfdd14a4b3477cf3d3605a3eccdc771ed8bfd4a1ebee",
+      "hash": "8ba3032490b99d9a23e3e5f9695a9195840ac359ff3356ffb008e9630e426720",
       "title": "RACE mode LED settings",
       "firmware_version": [
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "LEDS",
       "status": "OFFICIAL",
@@ -11251,10 +14050,12 @@
     },
     {
       "fullPath": "presets/4.5/leds/quaddiction_tinytrainer.txt",
-      "hash": "0c2ce894b2e4c7ab236cd45a39e2a6043592931cf985db7fc48cc0f0ecd30813",
+      "hash": "3a5cba987b469a3d9378c181546b9b51c3e4877e3ec08c38b1d7175eec4f3798",
       "title": "Quaddiction TinyTrainer LED settings",
       "firmware_version": [
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "LEDS",
       "status": "OFFICIAL",
@@ -11361,10 +14162,12 @@
     },
     {
       "fullPath": "presets/4.5/other/bensonk-switches.txt",
-      "hash": "ca0d77d0054512da7ca4551de98098612c3a7b1d4307156b018b03807f03ebf3",
+      "hash": "b3fc0d1d3d2f2efafe797d1066169a8466b3895444f81c30b0797823ffc46e0f",
       "title": "bensonk - Standard switch settings",
       "firmware_version": [
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "OTHER",
       "status": "COMMUNITY",
@@ -11374,6 +14177,25 @@
         "modes"
       ],
       "author": "bensonk",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/4.5/other/blackbox_disable.txt",
+      "hash": "518bbf895ea0a4a809a47481a75e4cc8618ec959cc0698ad2932b9ddc2073408",
+      "title": "4.5 Blackbox disable settings",
+      "firmware_version": [
+        "4.5"
+      ],
+      "category": "OTHER",
+      "status": "OFFICIAL",
+      "keywords": [
+        "blackbox",
+        "logging",
+        "log",
+        "disable",
+        "sugarK"
+      ],
+      "author": "sugarK",
       "priority": 0
     },
     {
@@ -11430,6 +14252,25 @@
         "reset",
         "3d",
         "upside down"
+      ],
+      "author": "Betaflight",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/4.5/other/reset_blackbox.txt",
+      "hash": "af2610af858a7b9a8d2dab3aef278a018aaa97390c908a5649e9105ce118d3bc",
+      "title": "Reset 4.5 Blackbox settings",
+      "firmware_version": [
+        "4.5"
+      ],
+      "category": "OTHER",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "blackbox",
+        "logging",
+        "log"
       ],
       "author": "Betaflight",
       "priority": 0
@@ -11568,12 +14409,14 @@
     },
     {
       "fullPath": "presets/4.5/rates/ZoeFPV_3D_rates.txt",
-      "hash": "0e6a717400f59ff9e6e94f7738235b75d5158d1171ea53556ac114d76f63c3f3",
+      "hash": "a1d6cac3cbfde50b1c9a67da4ca59d59561223873077728af7c9637595537199",
       "title": "ZoeFPV 3D Rate Bomb",
       "firmware_version": [
         "4.3",
         "4.4",
-        "4.5"
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "RATES",
       "status": "EXPERIMENTAL",
@@ -13081,7 +15924,7 @@
     },
     {
       "fullPath": "presets/4.5/vtx/BetaFPV_AirFC.txt",
-      "hash": "824235426462d2923a3e427ca706588d2277a66a4fe0a620d7280d306223f23e",
+      "hash": "b8ff1135f34ba3e489b4b0ae12d5c22a72c83e29dcf712979609e535410e9b6f",
       "title": "BetaFPV Air Brushless FC 4in1 VTX Table",
       "firmware_version": [
         "4.2",
@@ -13089,7 +15932,8 @@
         "4.4",
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -13106,12 +15950,13 @@
     },
     {
       "fullPath": "presets/4.5/vtx/HDZero.txt",
-      "hash": "6b3f273dadc30501199ded43ceeb0c6c0b38e41284e58408d2471e6e19e0c4b6",
+      "hash": "fdcd4d83c14e49fcd7d8738b2059ae20a2dd00b832f5d0077adf0727a86112ac",
       "title": "HDZero VTXs",
       "firmware_version": [
         "4.5",
         "2025.12",
-        "2026.6"
+        "2026.6",
+        "2026.12"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
