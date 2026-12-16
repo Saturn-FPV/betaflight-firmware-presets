@@ -654,7 +654,7 @@
 			set align_board_yaw = 0
 			set motor_output_reordering = 0,1,2,3,4,5,6,7
 			rxfail 3 s 1300 #throttle hover set
-			set ap_hover_throttle = 1300
+			set ap_hover_throttle = 1300 #throttle hover set
 		#$ OPTION END
 		#$ OPTION BEGIN (UNCHECKED): JeNo Wasp
 			set craft_name = JeNo Wasp
@@ -770,7 +770,7 @@
 			set craft_name = Cinelog30
 			set motor_pwm_protocol = DSHOT300
 			set pid_process_denom = 2
-			set motor_poles = 12 #9N12P
+			set motor_poles = 12
 			set ibata_scale = 217
 			set acc_calibration = -63,-27,-15,1
 			set align_board_roll = 180
@@ -932,15 +932,15 @@
 	#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Battery Profiles
 		#$ OPTION BEGIN (UNCHECKED): 2S
 			battery_profile 0
-			set battery_profile_name = 2S_LIHV_550
+			set battery_profile_name = LIHV550
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
-			set vbat_min_cell_voltage = 340
+			set vbat_min_cell_voltage = 330
 			set bat_capacity = 550
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 1
-			set battery_profile_name = 2S_LIION_3000
+			set battery_profile_name = LION3000
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 300
@@ -948,7 +948,7 @@
 			set bat_capacity = 3000
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 2
-			set battery_profile_name = 2S_LIION_5000
+			set battery_profile_name = LION5000
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 300
@@ -958,7 +958,7 @@
 		#$ OPTION END
 		#$ OPTION BEGIN (UNCHECKED): 4S
 			battery_profile 0
-			set battery_profile_name = 4S_LIPO_650
+			set battery_profile_name = LIPO650
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
@@ -966,7 +966,7 @@
 			set bat_capacity = 650
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 1
-			set battery_profile_name = 4S_LIHV_850
+			set battery_profile_name = LIHV850
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
@@ -974,7 +974,7 @@
 			set bat_capacity = 850
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 2
-			set battery_profile_name = 4S_LIHV_1100
+			set battery_profile_name = LIHV1100
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
@@ -984,7 +984,7 @@
 		#$ OPTION END
 		#$ OPTION BEGIN (UNCHECKED): 6S
 			battery_profile 0
-			set battery_profile_name = 6S_LIHV
+			set battery_profile_name = LIHV1500
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
@@ -992,7 +992,7 @@
 			set bat_capacity = 1500
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 1
-			set battery_profile_name = 6S_LIHV
+			set battery_profile_name = LIHV7000
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
@@ -1000,7 +1000,7 @@
 			set bat_capacity = 7000
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 2
-			set battery_profile_name = 6S_LIION
+			set battery_profile_name = LION9000
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 300
