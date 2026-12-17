@@ -313,6 +313,7 @@
 				
 				set dyn_idle_min_rpm = 30
 				set thrust_linear = 20
+				set vbat_sag_compensation = 50
 				
 			# -- Filter --
 				set simplified_gyro_filter = ON
