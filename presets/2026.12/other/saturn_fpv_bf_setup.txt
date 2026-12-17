@@ -9,6 +9,8 @@
 	#$ DISCUSSION: https://github.com/betaflight/firmware-presets/pull/nn
 
 # -- To Do --
+	# double check Jeno T-Hobby ibata_scale
+	# double check Cinelog30 hover throttle (adjust vbat_sag_compensation or throttle curve)
 
 # -- Description --
 	#$ DESCRIPTION: Description:
@@ -18,6 +20,18 @@
 	#$ DESCRIPTION: 
 	#$ DESCRIPTION: Option Explanation
 	#$ DESCRIPTION: -----------
+	#$ DESCRIPTION: Mag and GPS errors when applying the preset are expected, press "Save anyway". <br>
+	#$ DESCRIPTION: Thrust Linear has changed in 2026.6. The same value (30) leads to a higher outcome than in 2025.12. <br>
+	#$ DESCRIPTION: Battery profiles are set together with the OSD profile (AUX7). <br>
+	#$ DESCRIPTION: Vbat warnings, "remaining time" and the flashing of the mAh drawn and "remaining time" OSD elements depend on the active battery profile. <br>
+	#$ DESCRIPTION: Tunes depend on "Reset Tune & Filter", always select it together with a tune. <br>
+	#$ DESCRIPTION: <br>
+	#$ DESCRIPTION: Tunes not included, use the SupaflyFPV Freestyle 5 Inch EasyTune preset: <br>
+	#$ DESCRIPTION: Jeno Halo: Flying with Action Camera, Clean Build, Master Multiplier slider 1.2 <br>
+	#$ DESCRIPTION: Jeno T-Hobby: No Action Camera, Clean Build, Master Multiplier slider 1.25 <br>
+	#$ DESCRIPTION: Apply SupaflyFPV first, without a Receiver UART option. Then apply this preset without "Reset Tune & Filter" and without a tune. <br>
+	#$ DESCRIPTION: SupaflyFPV's RC Link option equals "Official Auto Packet Freestyle", the Radio Link option of this preset overwrites it. <br>
+	#$ DESCRIPTION: <br>
 	#$ DESCRIPTION: Date: 2026-12-11
 	#$ DESCRIPTION: <br>
 	#$ DESCRIPTION: <br>
@@ -148,6 +162,9 @@
 # -- Options --
 
 	#$ OPTION_GROUP BEGIN: Tune
+		# Jeno Halo and Jeno T-Hobby: SupaflyFPV Freestyle 5 Inch EasyTune preset, see description
+			# Jeno Halo: Flying with Action Camera, Clean Build, Master Multiplier slider 1.2
+			# Jeno T-Hobby: No Action Camera, Clean Build, Master Multiplier slider 1.25
 		#$ OPTION BEGIN (UNCHECKED): Tune Basics
 			profile 0
 			set dshot_bidir = ON
@@ -182,7 +199,6 @@
 				set simplified_gyro_filter_multiplier = 150
 				set gyro_lpf1_static_hz = 0 #equals off
 				set gyro_lpf1_dyn_min_hz = 0 #equals off
-				set gyro_lpf2_static_hz = 750 #slider dependent
 				
 				set rpm_filter_harmonics = 3
 				set rpm_filter_min_hz = 100
@@ -195,15 +211,13 @@
 				
 				set simplified_dterm_filter = ON
 				set simplified_dterm_filter_multiplier = 120
-				set dterm_lpf1_dyn_min_hz = 90 #slider dependent
-				set dterm_lpf1_dyn_max_hz = 180 #slider dependent
 				set dterm_lpf1_type = PT3
-				set dterm_lpf1_static_hz = 90 #slider dependent
 				set dterm_lpf2_static_hz = 0 #equals off
 				
 			# -- MISC
 				set dshot_bidir = ON
-				simplified_tuning apply #calculates the PIDs from the sliders
+				set motor_idle = 550 #default
+				simplified_tuning apply #calculates PIDs and gyro / D-term filters from the sliders
 		#$ OPTION END
 		#$ OPTION BEGIN (UNCHECKED): BnF Chimera
 			profile 0 #= PID profile 1 in the app
@@ -224,16 +238,13 @@
 				set iterm_relax_cutoff = 10
 				set anti_gravity_gain = 90
 				
+				set throttle_boost = 5 #default
 				set dyn_idle_min_rpm = 20
 				set thrust_linear = 20
 				
 			# -- Filter --
 				set simplified_gyro_filter = ON
 				set simplified_gyro_filter_multiplier = 120
-				set gyro_lpf1_static_hz = 300
-				set gyro_lpf1_dyn_min_hz = 300
-				set gyro_lpf1_dyn_max_hz = 600
-				set gyro_lpf2_static_hz = 600
 				
 				set rpm_filter_harmonics = 2
 				
@@ -243,106 +254,12 @@
 				
 				set simplified_dterm_filter = ON
 				set simplified_dterm_filter_multiplier = 120
-				set dterm_lpf1_dyn_min_hz = 90
-				set dterm_lpf1_dyn_max_hz = 180
-				set dterm_lpf1_static_hz = 90
-				set dterm_lpf2_static_hz = 180
 				set yaw_lowpass_hz = 0 #equals off
 				
 			# -- MISC
 				set dshot_bidir = ON
 				set motor_idle = 1000 #10%, default 550
-				simplified_tuning apply #calculates the PIDs from the sliders
-		#$ OPTION END
-		#$ OPTION BEGIN (UNCHECKED): BnF Mob7
-			profile 0 #= PID profile 1 in the app
-			# -- PID --
-				set simplified_pids_mode = RPY
-				set simplified_master_multiplier = 110
-				set simplified_i_gain = 100
-				set simplified_d_gain = 100
-				set simplified_pi_gain = 100
-				set simplified_d_max_gain = 0
-				set simplified_feedforward_gain = 100
-				set simplified_pitch_d_gain = 100
-				set simplified_pitch_pi_gain = 100
-				
-				set throttle_boost = 10
-				set dyn_idle_min_rpm = 40
-				set thrust_linear = 30
-				
-			# -- Filter --
-				set simplified_gyro_filter = ON
-				set simplified_gyro_filter_multiplier = 150
-				set gyro_lpf1_static_hz = 0 #equals off
-				set gyro_lpf1_dyn_min_hz = 0 #equals off
-				set gyro_lpf1_dyn_max_hz = 0
-				set gyro_lpf2_static_hz = 750 #slider dependent
-				
-				set rpm_filter_harmonics = 3
-				set rpm_filter_min_hz = 200
-				set rpm_filter_weights = 90,30,60
-				set rpm_filter_q = 800
-				
-				set dyn_notch_count = 1
-				set dyn_notch_q = 500
-				
-			# -- MISC
-				set dshot_bidir = ON
-				set motor_idle = 1000 #10%, default 550
-				simplified_tuning apply #calculates the PIDs from the sliders
-		#$ OPTION END
-		#$ OPTION BEGIN (UNCHECKED): BnF Cinelog30
-			profile 0 #= PID profile 1 in the app
-			# -- PID --
-				set pidsum_limit = 1000
-				set pidsum_limit_yaw = 1000
-				
-				set simplified_pids_mode = RPY
-				set simplified_master_multiplier = 120
-				set simplified_i_gain = 50
-				set simplified_d_gain = 140
-				set simplified_pi_gain = 100
-				set simplified_d_max_gain = 0
-				set simplified_feedforward_gain = 100
-				set simplified_pitch_d_gain = 120
-				set simplified_pitch_pi_gain = 110
-				
-				set iterm_relax_cutoff = 10
-				set anti_gravity_gain = 90
-				
-				set dyn_idle_min_rpm = 30
-				set thrust_linear = 20
-				set vbat_sag_compensation = 50
-				
-			# -- Filter --
-				set simplified_gyro_filter = ON
-				set simplified_gyro_filter_multiplier = 120
-				set gyro_lpf1_static_hz = 300 #slider dependent
-				set gyro_lpf1_dyn_min_hz = 300 #slider dependent
-				set gyro_lpf1_dyn_max_hz = 600 #slider dependent
-				set gyro_lpf2_static_hz = 600 #slider dependent
-				
-				set rpm_filter_harmonics = 3
-				set rpm_filter_weights = 100,40,60
-				set rpm_filter_q = 700
-				
-				set dyn_notch_count = 1
-				set dyn_notch_q = 400
-				set dyn_notch_max_hz = 750
-				
-				set simplified_dterm_filter = ON
-				set simplified_dterm_filter_multiplier = 120
-				set dterm_lpf1_dyn_min_hz = 90 #slider dependent
-				set dterm_lpf1_dyn_max_hz = 180 #slider dependent
-				set dterm_lpf1_static_hz = 90 #slider dependent
-				set dterm_lpf2_static_hz = 180 #slider dependent
-				set yaw_lowpass_hz = 0 #equals off
-				
-			# -- MISC
-				set dshot_bidir = ON
-				set motor_idle = 1000 #10%, default 550
-				simplified_tuning apply #calculates the PIDs from the sliders
+				simplified_tuning apply #calculates PIDs and gyro / D-term filters from the sliders
 		#$ OPTION END
 		#$ OPTION BEGIN (UNCHECKED): Mars 2
 			profile 0 #= PID profile 1 in the app
@@ -363,6 +280,7 @@
 				set iterm_relax_cutoff = 20
 				set anti_gravity_gain = 120
 				
+				set throttle_boost = 5 #default
 				set dyn_idle_min_rpm = 30
 				set thrust_linear = 30
 				
@@ -372,7 +290,6 @@
 				set gyro_lpf1_static_hz = 0 #equals off
 				set gyro_lpf1_dyn_min_hz = 0 #equals off
 				set gyro_lpf1_dyn_max_hz = 0
-				set gyro_lpf2_static_hz = 750 #slider dependent
 				
 				set rpm_filter_harmonics = 3
 				set rpm_filter_min_hz = 200
@@ -384,16 +301,12 @@
 				
 				set simplified_dterm_filter = ON
 				set simplified_dterm_filter_multiplier = 100 #default
-				set dterm_lpf1_dyn_min_hz = 75 #slider dependent
-				set dterm_lpf1_dyn_max_hz = 150 #slider dependent
 				set dterm_lpf1_type = PT1 #default
-				set dterm_lpf1_static_hz = 75 #slider dependent
-				set dterm_lpf2_static_hz = 150 #slider dependent
 				
 			# -- MISC
 				set dshot_bidir = ON
 				set motor_idle = 1000 #10%, default 550
-				simplified_tuning apply #calculates the PIDs from the sliders
+				simplified_tuning apply #calculates PIDs and gyro / D-term filters from the sliders
 		#$ OPTION END
 		#$ OPTION BEGIN (UNCHECKED): Mars 3
 			profile 0 #= PID profile 1 in the app
@@ -424,7 +337,6 @@
 				set gyro_lpf1_static_hz = 0 #equals off
 				set gyro_lpf1_dyn_min_hz = 0 #equals off
 				set gyro_lpf1_dyn_max_hz = 0
-				set gyro_lpf2_static_hz = 1000 #slider dependent
 				
 				set rpm_filter_harmonics = 3
 				set rpm_filter_min_hz = 150
@@ -438,8 +350,6 @@
 				
 				set simplified_dterm_filter = ON
 				set simplified_dterm_filter_multiplier = 150
-				set dterm_lpf1_dyn_min_hz = 112 #slider dependent
-				set dterm_lpf1_dyn_max_hz = 225 #slider dependent
 				set dterm_lpf1_type = PT2
 				set dterm_lpf1_static_hz = 0 #equals off
 				set dterm_lpf2_static_hz = 0 #equals off
@@ -447,8 +357,194 @@
 			# -- MISC
 				set dshot_bidir = ON
 				set motor_idle = 1000 #10%, default 550
-				simplified_tuning apply #calculates the PIDs from the sliders
+				simplified_tuning apply #calculates PIDs and gyro / D-term filters from the sliders
 		#$ OPTION END
+		#$ OPTION BEGIN (UNCHECKED): Mars 4
+			profile 0 #= PID profile 1 in the app
+			# -- PID --
+				set pidsum_limit = 500 #default
+				set pidsum_limit_yaw = 400 #default
+				
+				set simplified_pids_mode = RPY
+				set simplified_master_multiplier = 110
+				set simplified_i_gain = 120
+				set simplified_d_gain = 130
+				set simplified_pi_gain = 100
+				set simplified_d_max_gain = 0
+				set simplified_feedforward_gain = 100
+				set simplified_pitch_d_gain = 120
+				set simplified_pitch_pi_gain = 100
+				
+				set throttle_boost = 5 #default
+				set dyn_idle_min_rpm = 30
+				set thrust_linear = 30
+				
+			# -- Filter --
+				set simplified_gyro_filter = ON
+				set simplified_gyro_filter_multiplier = 150
+				set gyro_lpf1_static_hz = 0 #equals off
+				set gyro_lpf1_dyn_min_hz = 0 #equals off
+				set gyro_lpf1_dyn_max_hz = 0
+				
+				set rpm_filter_harmonics = 3 #default
+				set rpm_filter_min_hz = 100 #default
+				set rpm_filter_weights = 100,100,100 #default
+				set rpm_filter_q = 500 #default
+				set rpm_filter_fade_range_hz = 50 #default
+				
+				set dyn_notch_count = 1
+				set dyn_notch_q = 500
+				
+				set simplified_dterm_filter = ON
+				set simplified_dterm_filter_multiplier = 120
+				set dterm_lpf1_type = PT1 #default
+				
+			# -- MISC
+				set dshot_bidir = ON
+				set motor_idle = 1000 #10%, default 550
+				simplified_tuning apply #calculates PIDs and gyro / D-term filters from the sliders
+		#$ OPTION END
+		#$ OPTION BEGIN (UNCHECKED): Mob7
+			profile 0 #= PID profile 1 in the app
+			# -- PID --
+				set pidsum_limit = 1000
+				set pidsum_limit_yaw = 1000
+				
+				set simplified_pids_mode = RPY
+				set simplified_master_multiplier = 110
+				set simplified_i_gain = 100
+				set simplified_d_gain = 100
+				set simplified_pi_gain = 100
+				set simplified_d_max_gain = 0
+				set simplified_feedforward_gain = 100
+				set simplified_pitch_d_gain = 100
+				set simplified_pitch_pi_gain = 100
+				
+				set throttle_boost = 10
+				set dyn_idle_min_rpm = 40
+				set thrust_linear = 30
+				
+			# -- Filter --
+				set simplified_gyro_filter = ON
+				set simplified_gyro_filter_multiplier = 150
+				set gyro_lpf1_static_hz = 0 #equals off
+				set gyro_lpf1_dyn_min_hz = 0 #equals off
+				set gyro_lpf1_dyn_max_hz = 0
+				
+				set rpm_filter_harmonics = 3
+				set rpm_filter_min_hz = 200
+				set rpm_filter_weights = 90,30,60
+				set rpm_filter_q = 800
+				
+				set dyn_notch_count = 1
+				set dyn_notch_q = 500
+				
+			# -- MISC
+				set dshot_bidir = ON
+				set motor_idle = 1000 #10%, default 550
+				simplified_tuning apply #calculates PIDs and gyro / D-term filters from the sliders
+		#$ OPTION END
+		#$ OPTION BEGIN (UNCHECKED): Micro Apex
+			profile 0 #= PID profile 1 in the app
+			# -- PID --
+				set simplified_pids_mode = RPY
+				set simplified_master_multiplier = 120
+				set simplified_i_gain = 85
+				set simplified_d_gain = 100
+				set simplified_pi_gain = 105
+				set simplified_d_max_gain = 0
+				set simplified_feedforward_gain = 85
+				set simplified_pitch_d_gain = 110
+				set simplified_pitch_pi_gain = 110
+				
+				set iterm_relax_cutoff = 20
+				set anti_gravity_gain = 120
+				
+				set tpa_mode = PD
+				set tpa_rate = 50
+				set tpa_breakpoint = 1250
+				set tpa_low_breakpoint = 1100
+				set tpa_low_always = ON
+				
+				set throttle_boost = 10
+				set dyn_idle_min_rpm = 30
+				set thrust_linear = 30
+				
+			# -- Filter --
+				set simplified_gyro_filter = ON
+				set simplified_gyro_filter_multiplier = 130
+				set gyro_lpf1_static_hz = 0 #equals off
+				set gyro_lpf1_dyn_min_hz = 0 #equals off
+				
+				set rpm_filter_min_hz = 150
+				set rpm_filter_weights = 100,30,60
+				set rpm_filter_q = 700
+				set rpm_filter_fade_range_hz = 100
+				
+				set dyn_notch_count = 1
+				set dyn_notch_q = 400
+				set dyn_notch_min_hz = 90
+				set dyn_notch_max_hz = 400
+				
+				set simplified_dterm_filter = ON
+				set simplified_dterm_filter_multiplier = 80
+				set dterm_lpf1_dyn_min_hz = 0 #equals off
+				set dterm_lpf1_static_hz = 0 #equals off
+				set dterm_lpf2_type = PT3
+				
+			# -- MISC
+				set dshot_bidir = ON
+				set motor_idle = 550 #default
+				simplified_tuning apply #calculates PIDs and gyro / D-term filters from the sliders
+		#$ OPTION END
+		#$ OPTION BEGIN (UNCHECKED): Cinelog30
+			profile 0 #= PID profile 1 in the app
+			# -- PID --
+				set pidsum_limit = 1000
+				set pidsum_limit_yaw = 1000
+				
+				set simplified_pids_mode = RPY
+				set simplified_master_multiplier = 120
+				set simplified_i_gain = 50
+				set simplified_d_gain = 140
+				set simplified_pi_gain = 100
+				set simplified_d_max_gain = 0
+				set simplified_feedforward_gain = 100
+				set simplified_pitch_d_gain = 120
+				set simplified_pitch_pi_gain = 110
+				
+				set iterm_relax_cutoff = 10
+				set anti_gravity_gain = 90
+				
+				set throttle_boost = 5 #default
+				set dyn_idle_min_rpm = 30
+				set thrust_linear = 20
+				set vbat_sag_compensation = 50
+				
+			# -- Filter --
+				set simplified_gyro_filter = ON
+				set simplified_gyro_filter_multiplier = 120
+				
+				set rpm_filter_harmonics = 3
+				set rpm_filter_weights = 100,40,60
+				set rpm_filter_q = 700
+				
+				set dyn_notch_count = 1
+				set dyn_notch_q = 400
+				set dyn_notch_max_hz = 750
+				
+				set simplified_dterm_filter = ON
+				set simplified_dterm_filter_multiplier = 120
+				set yaw_lowpass_hz = 0 #equals off
+				
+			# -- MISC
+				set dshot_bidir = ON
+				set motor_idle = 1000 #10%, default 550
+				simplified_tuning apply #calculates PIDs and gyro / D-term filters from the sliders
+		#$ OPTION END
+	#$ OPTION_GROUP END
+
+	#$ OPTION_GROUP BEGIN: (EXCLUSIVE) Chirp
 		#$ OPTION BEGIN (UNCHECKED): Chirp Values (default)
 			set chirp_lag_freq_hz = 3
 			set chirp_lead_freq_hz = 30
@@ -566,11 +662,11 @@
 		#$ OPTION BEGIN (UNCHECKED): Crash Recovery OFF (DEFAULT)
 			set crash_recovery = OFF
 		#$ OPTION END
-		#$ OPTION BEGIN (UNCHECKED): Runaway Takeoff Prevention ON (DEFAULT)
-			set runaway_takeoff_prevention = ON
-		#$ OPTION END
 		#$ OPTION BEGIN (UNCHECKED): Runaway Takeoff Prevention OFF
 			set runaway_takeoff_prevention = OFF
+		#$ OPTION END
+		#$ OPTION BEGIN (UNCHECKED): Runaway Takeoff Prevention ON (DEFAULT)
+			set runaway_takeoff_prevention = ON
 		#$ OPTION END
 		#$ OPTION BEGIN (UNCHECKED): Crash Flip Fast (auto stop & re-arm)
 			set crashflip_rate = 30 #motors cut once the quad has flipped (about 90 deg or 300 deg/s)
@@ -761,8 +857,8 @@
 			rxfail 3 s 1300 #throttle hover set
 			set ap_hover_throttle = 1300 #throttle hover set
 		#$ OPTION END
-		#$ OPTION BEGIN (UNCHECKED): JeNo Wasp
-			set craft_name = JeNo Wasp
+		#$ OPTION BEGIN (UNCHECKED): Jeno Wasp
+			set craft_name = Jeno Wasp
 			set motor_pwm_protocol = DSHOT300
 			set pid_process_denom = 2
 			set motor_poles = 14
@@ -773,8 +869,8 @@
 			set align_board_yaw = 180
 			set motor_output_reordering = 3,2,1,0,4,5,6,7
 		#$ OPTION END
-		#$ OPTION BEGIN (UNCHECKED): JeNo T-Hobby
-			set craft_name = JeNo T-Hobby
+		#$ OPTION BEGIN (UNCHECKED): Jeno T-Hobby
+			set craft_name = Jeno T-Hobby
 			set motor_pwm_protocol = DSHOT300
 			set pid_process_denom = 2
 			set motor_poles = 14
@@ -785,8 +881,8 @@
 			set align_board_yaw = 180
 			set motor_output_reordering = 3,2,1,0,4,5,6,7
 		#$ OPTION END
-		#$ OPTION BEGIN (UNCHECKED): JeNo Halo
-			set craft_name = JeNo Halo
+		#$ OPTION BEGIN (UNCHECKED): Jeno Halo
+			set craft_name = Jeno Halo
 			set motor_pwm_protocol = DSHOT600
 			set pid_process_denom = 1
 			set motor_poles = 14
@@ -838,15 +934,17 @@
 			set motor_pwm_protocol = DSHOT300
 			set pid_process_denom = 2
 			set motor_poles = 14
-			set ibata_scale = 450
+			set ibata_scale = 250
 			set acc_calibration = -40,17,10,1
 			set align_board_roll = 0
 			set align_board_pitch = 0
 			set align_board_yaw = -45
 			set motor_output_reordering = 0,1,2,3,4,5,6,7
+			rxfail 3 s 1400 #throttle hover set
+			set ap_hover_throttle = 1400 #throttle hover set
 		#$ OPTION END
-		#$ OPTION BEGIN (UNCHECKED): Mob7 HKV (BMI270)
-			set craft_name = Mob7 HKV
+		#$ OPTION BEGIN (UNCHECKED): Mob7 (BMI270)
+			set craft_name = Mob7
 			set motor_pwm_protocol = DSHOT300
 			set pid_process_denom = 1 #3.2k
 			set motor_poles = 12
@@ -999,7 +1097,7 @@
 			set gps_baud = 57600
 			set esc_sensor_uart = NONE
 		#$ OPTION END
-		#$ OPTION BEGIN (UNCHECKED): Mob7 hkv
+		#$ OPTION BEGIN (UNCHECKED): Mob7
 			set msp_2_uart = NONE #msp_1_uart stays on USB (VCP)
 			set msp_3_uart = NONE
 			set rx_uart = UART2

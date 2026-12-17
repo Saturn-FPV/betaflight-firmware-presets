@@ -579,6 +579,7 @@
       "SBUS fast",
       "SD",
       "secretfader",
+      "servo",
       "settek",
       "Sh*t pilot",
       "shames",
@@ -588,6 +589,7 @@
       "Smart",
       "smart audio",
       "smartaudio",
+      "smix",
       "smoothing",
       "snappy",
       "Solid250",
@@ -1344,6 +1346,29 @@
       "priority": 100
     },
     {
+      "fullPath": "presets/2025.12/osd/bensonk.txt",
+      "hash": "d8a108b5bc2835fb6fbedc0ac5554f257d9ba5ef96fd9c4b0c03835643df8db9",
+      "title": "bensonk standard OSD config",
+      "firmware_version": [
+        "2025.12",
+        "2026.6"
+      ],
+      "category": "OSD",
+      "status": "COMMUNITY",
+      "keywords": [
+        "OSD",
+        "TBS",
+        "TBS Core",
+        "GPS",
+        "navigation",
+        "longrange",
+        "mountain surfing",
+        "MtnSurf"
+      ],
+      "author": "bensonk",
+      "priority": 0
+    },
+    {
       "fullPath": "presets/2025.12/osd/defaults.txt",
       "hash": "82aecb211c6ed2fc0d6bcbefd59c2535b324c34f73c1c2649cdb821adaf2b63f",
       "title": "Default 2025.12 OSD settings",
@@ -1524,6 +1549,44 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/2025.12/other/custom_nmea.txt",
+      "hash": "475d1056c26197d2db5551d423ac165e212b5a8655afbaced480398d92bbb4d1",
+      "title": "Custom NMEA commands",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "gps",
+        "custom commands",
+        "nmea"
+      ],
+      "author": "KMfpv",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/other/gyroflow_min_blackbox.txt",
+      "hash": "3bb65f76a27229b218298a4f43e186b426e6d15ea69e4142f66b02fd7d503437",
+      "title": "Gyroflow minimum settings",
+      "firmware_version": [
+        "2025.12",
+        "2026.6"
+      ],
+      "category": "OTHER",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "gyroflow",
+        "blackbox",
+        "log",
+        "DDC",
+        "Acrobaix",
+        "Garban"
+      ],
+      "author": "Garban",
+      "priority": 0
+    },
+    {
       "fullPath": "presets/2025.12/other/reset_3d.txt",
       "hash": "52385634e24c534dac9da4ca96e6cf9958872a8b4534d2c6b480273c27fd5e2c",
       "title": "Reset 3D settings to 2025.12 default settings",
@@ -1562,7 +1625,7 @@
     },
     {
       "fullPath": "presets/2025.12/other/reset_gps.txt",
-      "hash": "b2e065b7bbf6eef24d377a596428f2978800214de8c3a5606737c725d559e527",
+      "hash": "0046a2339ac35c3d52bf7a810104f40ef6cd463c1f52c03014871c38733551af",
       "title": "Reset GPS to 2025.12 default settings",
       "firmware_version": [
         "2025.12"
@@ -2589,6 +2652,25 @@
       "author": "ctzsnooze",
       "force_options_review": true,
       "priority": 10000000000
+    },
+    {
+      "fullPath": "presets/2025.12/rc_link/reset_to_defaults.txt",
+      "hash": "593d6cb0423a5d3f7e92d371a9bf4e5962b16b145bc122bb2522f4ce8c276092",
+      "title": "Reset ALL RC link related settings",
+      "firmware_version": [
+        "2025.12",
+        "2026.6"
+      ],
+      "category": "RC_LINK",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "rc link",
+        "rc_link"
+      ],
+      "author": "Betaflight",
+      "priority": 0
     },
     {
       "fullPath": "presets/2025.12/rc_link/tbs/crossfire_150hz.txt",
@@ -4471,7 +4553,7 @@
     },
     {
       "fullPath": "presets/2026.12/other/saturn_fpv_bf_setup.txt",
-      "hash": "6eca4e9753447396efdc3cc0187001b11b1c5864d68850c88e81718040cf9721",
+      "hash": "05aa5e04cb3a5b0bcfc429c36dc3654d81853fd44f4a4fec42ee6dcc2864f33d",
       "title": "Saturn FPV Setup",
       "firmware_version": [
         "2026.12"
@@ -6476,6 +6558,23 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/2026.6/other/custom_nmea.txt",
+      "hash": "273d2e1b5763a3298f804455c4555d21abdcc32fd5732fb15713669e637e9035",
+      "title": "Custom NMEA commands",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "gps",
+        "custom commands",
+        "nmea"
+      ],
+      "author": "KMfpv",
+      "priority": 0
+    },
+    {
       "fullPath": "presets/2026.6/other/reset_3d.txt",
       "hash": "37849e188a828f54e5ce0c7f68341c53627048c418838bc24dd1f2ecf8aa94ed",
       "title": "Reset 3D settings to 2026.6 default settings",
@@ -8303,13 +8402,16 @@
     },
     {
       "fullPath": "presets/4.3/other/ELRS_Passthrough.txt",
-      "hash": "1314352dd602fa60a9d8737439b20b91ffdd2ab0a92a378e66a7367f15f7f758",
+      "hash": "3e7db8fb4325244bdcbf4a3256e0937e1877d6284718e7eef56cfc966721e1a1",
       "title": "ExpressLRS Passthrough Betaflight Settings",
       "firmware_version": [
         "3.5",
         "4.2",
         "4.3",
-        "4.4"
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "status": "OFFICIAL",
       "category": "OTHER",
@@ -8443,17 +8545,22 @@
     },
     {
       "fullPath": "presets/4.3/other/reset_servo.txt",
-      "hash": "4b54c73d5472a403fc0f15ebcef2951ada94a5b5ecd5111c31e7f1ee494d00ec",
-      "title": "Reset 4.3 Stats",
+      "hash": "39de27dfb74864751e4aaf0c1a6f8c80d884ed83091ea555156890c2aabd0efe",
+      "title": "Reset Servo settings",
       "firmware_version": [
-        "4.3"
+        "4.3",
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.6"
       ],
       "category": "OTHER",
       "status": "OFFICIAL",
       "keywords": [
         "defaults",
-        "reset statistics",
-        "stats"
+        "reset",
+        "servo",
+        "smix"
       ],
       "author": "Betaflight",
       "priority": 0
@@ -11967,6 +12074,27 @@
       "priority": 0
     },
     {
+      "fullPath": "presets/4.4/other/reset_names.txt",
+      "hash": "6460bc2f2e61a644871522556a91f03b639819518f8c3f108095b6ca41550dd3",
+      "title": "Reset Names",
+      "firmware_version": [
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.6"
+      ],
+      "category": "OTHER",
+      "status": "OFFICIAL",
+      "keywords": [
+        "defaults",
+        "reset",
+        "names",
+        "profile"
+      ],
+      "author": "Betaflight",
+      "priority": 0
+    },
+    {
       "fullPath": "presets/4.4/other/Tehllama_5in_Race_Multivoltage.txt",
       "hash": "69196f1b328ee290fb8293affa6dd96677d14512e1782112c4cb5af98f43e855",
       "title": "Tehllama 5\" Race Multivoltage",
@@ -13196,12 +13324,13 @@
     },
     {
       "fullPath": "presets/4.4/vtx/DJI_FPV-WTF_MSP-OSD.txt",
-      "hash": "d05545df4f821e10d4d0d95f22d96ca26105098464410864fcc48b7e8135e729",
+      "hash": "143d239a50d2577079c70b50ef5fe913448bfea02e39ffb384a46e211c6d49be",
       "title": "OSD for Fpv.wtf, DJI O3 & O4, Avatar HD",
       "firmware_version": [
         "4.4",
         "4.5",
-        "2025.12"
+        "2025.12",
+        "2026.6"
       ],
       "category": "VTX",
       "status": "COMMUNITY",
@@ -14075,7 +14204,7 @@
     },
     {
       "fullPath": "presets/4.5/osd/bensonk.txt",
-      "hash": "02af0529b806847b1128711bde753009000a659508ef23613ee7399b29685e98",
+      "hash": "c02c9802186a2741041e22428b01e7ba0933912020c60047a934e71ccf01ddea",
       "title": "bensonk standard OSD config",
       "firmware_version": [
         "4.5"
@@ -14200,7 +14329,7 @@
     },
     {
       "fullPath": "presets/4.5/other/custom_nmea.txt",
-      "hash": "10931aba011ca232171d37cdacdc287d5f261a8de12bb2f75bb9eef3f9c7b3bc",
+      "hash": "b844e9f2542816079220a1ef97d1bb38d4698d37120c19ddc18716f17393f1f8",
       "title": "Custom NMEA commands",
       "firmware_version": [
         "4.5"
@@ -14213,6 +14342,26 @@
         "nmea"
       ],
       "author": "KMfpv",
+      "priority": 0
+    },
+    {
+      "fullPath": "presets/4.5/other/gyroflow_min_blackbox.txt",
+      "hash": "9162eec34b1baaf1cbba7d0fedf90d3e0c9eec40f7278e9f2727fc7ebdcc98d3",
+      "title": "Gyroflow minimum settings",
+      "firmware_version": [
+        "4.5"
+      ],
+      "category": "OTHER",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "gyroflow",
+        "blackbox",
+        "log",
+        "DDC",
+        "Acrobaix",
+        "Garban"
+      ],
+      "author": "Garban",
       "priority": 0
     },
     {
@@ -14277,7 +14426,7 @@
     },
     {
       "fullPath": "presets/4.5/other/reset_gps.txt",
-      "hash": "e02daf2076331cda4141148d2cd029fed1c60803b07a4216d0e455e27a4b676a",
+      "hash": "60b742a795543295baeefad82e9e3a03b658a9a351edd903507fe7a6b882e302",
       "title": "Reset GPS to 4.5 default settings",
       "firmware_version": [
         "4.5"
