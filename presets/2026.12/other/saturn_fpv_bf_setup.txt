@@ -268,7 +268,7 @@
 				set simplified_pitch_pi_gain = 100
 				
 				set throttle_boost = 10
-				set dyn_idle_min_rpm = 30
+				set dyn_idle_min_rpm = 40
 				set thrust_linear = 30
 				
 			# -- Filter --
