@@ -933,6 +933,7 @@
 		#$ OPTION BEGIN (UNCHECKED): 2S
 			battery_profile 0
 			set battery_profile_name = LIHV550
+			set force_battery_cell_count = 2
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
@@ -941,6 +942,7 @@
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 1
 			set battery_profile_name = LION3000
+			set force_battery_cell_count = 2
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 300
@@ -949,6 +951,7 @@
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 2
 			set battery_profile_name = LION5000
+			set force_battery_cell_count = 2
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 300
@@ -959,6 +962,7 @@
 		#$ OPTION BEGIN (UNCHECKED): 4S
 			battery_profile 0
 			set battery_profile_name = LIPO650
+			set force_battery_cell_count = 4
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
@@ -967,6 +971,7 @@
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 1
 			set battery_profile_name = LIHV850
+			set force_battery_cell_count = 4
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
@@ -975,6 +980,7 @@
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 2
 			set battery_profile_name = LIHV1100
+			set force_battery_cell_count = 4
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
@@ -985,6 +991,7 @@
 		#$ OPTION BEGIN (UNCHECKED): 6S
 			battery_profile 0
 			set battery_profile_name = LIHV1500
+			set force_battery_cell_count = 6
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
@@ -993,6 +1000,7 @@
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 1
 			set battery_profile_name = LIHV7000
+			set force_battery_cell_count = 6
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
@@ -1001,6 +1009,7 @@
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 2
 			set battery_profile_name = LION9000
+			set force_battery_cell_count = 6
 			set vbat_max_cell_voltage = 440
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 300
