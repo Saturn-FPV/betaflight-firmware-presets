@@ -847,7 +847,7 @@
 			set gps_baud = 115200
 			set esc_sensor_uart = NONE
 		#$ OPTION END
-		#$ OPTION BEGIN (UNCHECKED): Jeno TP5
+		#$ OPTION BEGIN (UNCHECKED): TP5
 			set msp_2_uart = NONE #msp_1_uart stays on USB (VCP)
 			set msp_3_uart = NONE
 			set rx_uart = UART2
