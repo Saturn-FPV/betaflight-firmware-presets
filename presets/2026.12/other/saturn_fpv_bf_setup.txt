@@ -224,7 +224,7 @@
 				set iterm_relax_cutoff = 10
 				set anti_gravity_gain = 90
 				
-				set dyn_idle_min_rpm = 35
+				set dyn_idle_min_rpm = 30
 				set thrust_linear = 20
 				
 			# -- Filter --
@@ -268,7 +268,7 @@
 				set simplified_pitch_pi_gain = 100
 				
 				set throttle_boost = 10
-				set dyn_idle_min_rpm = 30
+				set dyn_idle_min_rpm = 50
 				set thrust_linear = 30
 				
 			# -- Filter --
@@ -311,9 +311,8 @@
 				set iterm_relax_cutoff = 10
 				set anti_gravity_gain = 90
 				
-				set dyn_idle_min_rpm = 35
-				set thrust_linear = 30
-				set vbat_sag_compensation = 100
+				set dyn_idle_min_rpm = 40
+				set thrust_linear = 20
 				
 			# -- Filter --
 				set simplified_gyro_filter = ON
@@ -938,7 +937,7 @@
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
 			set vbat_min_cell_voltage = 330
-			set bat_capacity = 550
+			set bat_capacity = 550 #osd element starts blinking.  warning depends on use_cbat_alerts and cbat_alert_percent
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 1
 			set battery_profile_name = LION3000
@@ -947,7 +946,7 @@
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 300
 			set vbat_min_cell_voltage = 260
-			set bat_capacity = 3000
+			set bat_capacity = 3000 #osd element starts blinking.  warning depends on use_cbat_alerts and cbat_alert_percent
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 2
 			set battery_profile_name = LION5000
@@ -956,7 +955,7 @@
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 300
 			set vbat_min_cell_voltage = 260
-			set bat_capacity = 5000
+			set bat_capacity = 5000 #osd element starts blinking.  warning depends on use_cbat_alerts and cbat_alert_percent
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 		#$ OPTION END
 		#$ OPTION BEGIN (UNCHECKED): 4S
@@ -967,7 +966,7 @@
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
 			set vbat_min_cell_voltage = 340
-			set bat_capacity = 650
+			set bat_capacity = 650 #osd element starts blinking.  warning depends on use_cbat_alerts and cbat_alert_percent
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 1
 			set battery_profile_name = LIHV850
@@ -976,7 +975,7 @@
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
 			set vbat_min_cell_voltage = 340
-			set bat_capacity = 850
+			set bat_capacity = 850 #osd element starts blinking.  warning depends on use_cbat_alerts and cbat_alert_percent
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 2
 			set battery_profile_name = LIHV1100
@@ -985,7 +984,7 @@
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
 			set vbat_min_cell_voltage = 340
-			set bat_capacity = 1100
+			set bat_capacity = 1100 #osd element starts blinking.  warning depends on use_cbat_alerts and cbat_alert_percent
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 		#$ OPTION END
 		#$ OPTION BEGIN (UNCHECKED): 6S
@@ -996,7 +995,7 @@
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
 			set vbat_min_cell_voltage = 340
-			set bat_capacity = 1500
+			set bat_capacity = 1500 #osd element starts blinking.  warning depends on use_cbat_alerts and cbat_alert_percent
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 1
 			set battery_profile_name = LIHV7000
@@ -1005,7 +1004,7 @@
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 350
 			set vbat_min_cell_voltage = 340
-			set bat_capacity = 7000
+			set bat_capacity = 7000 #osd element starts blinking.  warning depends on use_cbat_alerts and cbat_alert_percent
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 			battery_profile 2
 			set battery_profile_name = LION9000
@@ -1014,7 +1013,7 @@
 			set vbat_full_cell_voltage = 410
 			set vbat_warning_cell_voltage = 300
 			set vbat_min_cell_voltage = 260
-			set bat_capacity = 9000
+			set bat_capacity = 9000 #osd element starts blinking.  warning depends on use_cbat_alerts and cbat_alert_percent
 			set cbat_alert_percent = 10 #default, used when use_cbat_alerts = ON
 		#$ OPTION END
 	#$ OPTION_GROUP END
