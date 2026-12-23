@@ -898,7 +898,7 @@
 			set motor_pwm_protocol = DSHOT300
 			set pid_process_denom = 2
 			set motor_poles = 14
-#			set ibata_scale =
+			set ibata_scale = 217
 			set acc_calibration = -14,-159,22,1
 			set align_board_roll = 0
 			set align_board_pitch = 0
